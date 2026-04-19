@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>In-Store Ad Agent Dashboard</title>
+    <link rel="stylesheet" href="/static/dashboard.css" />
+  </head>
+  <body>
+    <header>
+      <h1>In-Store Ad Agent</h1>
+      <p>Local control panel for devices, campaigns, and impressions</p>
+      <p><a class="nav-link" href="/creative-studio">Open Creative Studio</a></p>
+    </header>
+
+    <main>
+      <section class="cards" id="summary-cards">
+        <article class="card"><h2>Devices</h2><p id="devices-count">-</p></article>
+        <article class="card"><h2>Ads</h2><p id="ads-count">-</p></article>
+        <article class="card"><h2>Impressions</h2><p id="impressions-count">-</p></article>
+      </section>
+
+      <section class="grid-two">
+        <article class="panel">
+          <h2>Register Device</h2>
+          <form id="device-form">
+            <label>Device ID <input name="device_id" required /></label>
+            <label>Name <input name="name" required /></label>
+            <label>Location <input name="location" required /></label>
+            <label>Tags (comma separated) <input name="tags" placeholder="entrance,beverage" /></label>
+            <button type="submit">Register</button>
+          </form>
+          <p class="feedback" id="device-feedback"></p>
+        </article>
+
+        <article class="panel">
+          <h2>Create Ad</h2>
+          <form id="ad-form">
+            <label>Name <input name="name" required /></label>
+            <label>Media URL <input name="media_url" required /></label>
+            <label>Duration (sec) <input name="duration_sec" type="number" min="1" value="10" required /></label>
+            <label>Start (ISO) <input name="start_at" required /></label>
+            <label>End (ISO) <input name="end_at" required /></label>
+            <label>Target Tags (comma separated) <input name="target_tags" placeholder="entrance,checkout" /></label>
+            <button type="submit">Create Ad</button>
+          </form>
+          <p class="feedback" id="ad-feedback"></p>
+        </article>
+      </section>
+
+      <section class="grid-two">
+        <article class="panel">
+          <h2>Devices</h2>
+          <table>
+            <thead>
+              <tr>
+                <th>ID</th>
+                <th>Name</th>
+                <th>Location</th>
+                <th>Tags</th>
+                <th>Heartbeat</th>
+              </tr>
+            </thead>
+            <tbody id="devices-table"></tbody>
+          </table>
+        </article>
+
+        <article class="panel">
+          <h2>Ads</h2>
+          <table>
+            <thead>
+              <tr>
+                <th>ID</th>
+                <th>Name</th>
+                <th>Duration</th>
+                <th>Tags</th>
+                <th>Window</th>
+              </tr>
+            </thead>
+            <tbody id="ads-table"></tbody>
+          </table>
+        </article>
+      </section>
+
+      <section class="panel">
+        <h2>Impressions by Ad</h2>
+        <table>
+          <thead>
+            <tr>
+              <th>Ad ID</th>
+              <th>Name</th>
+              <th>Impressions</th>
+            </tr>
+          </thead>
+          <tbody id="impressions-table"></tbody>
+        </table>
+      </section>
+    </main>
+
+    <script src="/static/dashboard.js"></script>
+  </body>
+</html>

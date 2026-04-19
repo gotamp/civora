@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Review Quote | Civora Site Furnishings</title>
+    <link rel="stylesheet" href="/static/store.css" />
+  </head>
+  <body class="review-page">
+    <header class="review-header">
+      <nav class="topbar" aria-label="Quote review navigation">
+        <a class="brand" href="/store" aria-label="Civora home">
+          <span class="brand-mark" aria-hidden="true"><span></span></span>
+          <span class="brand-text">
+            <strong>Civora</strong>
+            <small>Site Furnishings</small>
+          </span>
+        </a>
+        <div class="nav-actions">
+          <a href="/store">Back to Catalog</a>
+        </div>
+      </nav>
+      <section class="review-hero">
+        <p class="eyebrow">Quote review</p>
+        <h1>Confirm products before fulfillment.</h1>
+        <p>Review selected items, update quantities, add project details, and generate a fulfillment-ready Excel file.</p>
+      </section>
+    </header>
+
+    <main class="review-main">
+      <section class="review-layout">
+        <section class="review-items">
+          <div class="section-heading">
+            <div>
+              <p class="eyebrow">Selected items</p>
+              <h2 id="review-count">Loading quote...</h2>
+            </div>
+            <button id="clear-quote" type="button">Clear Quote</button>
+          </div>
+          <div id="review-items"></div>
+        </section>
+
+        <aside class="review-form-panel">
+          <p class="eyebrow">Buyer details</p>
+          <form id="quote-form">
+            <label>Name <input name="name" autocomplete="name" required /></label>
+            <label>Organization <input name="organization" autocomplete="organization" /></label>
+            <label>Email <input name="email" type="email" autocomplete="email" required /></label>
+            <label>Phone <input name="phone" autocomplete="tel" required /></label>
+            <label>Project Location <input name="project_location" placeholder="School, park, campus, city" /></label>
+            <label>Project Notes <textarea name="notes" rows="5" placeholder="Install site, preferred colors, timeline, delivery notes"></textarea></label>
+            <button class="primary-action" type="submit">Send to Fulfillment</button>
+          </form>
+          <div class="quote-result" id="quote-result" aria-live="polite"></div>
+        </aside>
+      </section>
+    </main>
+
+    <script src="/static/quote_review.js"></script>
+  </body>
+</html>

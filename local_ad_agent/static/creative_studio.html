@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Creative Studio</title>
+    <link rel="stylesheet" href="/static/dashboard.css" />
+  </head>
+  <body>
+    <header>
+      <h1>Creative Studio</h1>
+      <p>Generate ad creative drafts for in-store displays</p>
+      <p><a class="nav-link" href="/dashboard">Back to Dashboard</a></p>
+    </header>
+
+    <main>
+      <section class="panel">
+        <h2>Creative Input</h2>
+        <form id="creative-form">
+          <label>Brand <input name="brand" required /></label>
+          <label>Product <input name="product" required /></label>
+          <label>Audience <input name="audience" required placeholder="busy parents, students, commuters" /></label>
+          <label>Objective <input name="objective" required placeholder="increase morning footfall" /></label>
+          <label>Tone <input name="tone" value="confident" /></label>
+          <label>Placement <input name="placement" value="entrance TV" /></label>
+          <label>Constraints <input name="constraints" placeholder="No discounts language, short copy" /></label>
+          <button type="submit">Generate Creative</button>
+          <button type="button" id="generate-save-btn">Generate + Save Campaign Ad</button>
+        </form>
+        <p class="feedback" id="creative-feedback"></p>
+      </section>
+
+      <section class="panel">
+        <h2>Campaign Settings (for Save)</h2>
+        <form id="campaign-form">
+          <label>Media URL <input name="media_url" placeholder="https://cdn.local/creative.mp4" required /></label>
+          <label>Duration (sec) <input name="duration_sec" type="number" min="1" value="10" required /></label>
+          <label>Start (ISO) <input name="start_at" required /></label>
+          <label>End (ISO) <input name="end_at" required /></label>
+          <label>Target Tags (comma separated) <input name="target_tags" placeholder="entrance,beverage" /></label>
+        </form>
+      </section>
+
+      <section class="panel" id="creative-output">
+        <h2>Generated Draft</h2>
+        <pre id="creative-json">No creative generated yet.</pre>
+      </section>
+    </main>
+
+    <script src="/static/creative_studio.js"></script>
+  </body>
+</html>

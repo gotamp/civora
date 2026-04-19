@@ -1,0 +1,2504 @@
+{
+  "fulfillment_mapping": [
+    {
+      "public_model": "URB-PT-001",
+      "supplier": "Chongqing Arlau Civic Equipment Manufacturing Co., Ltd",
+      "supplier_model": "TB11",
+      "catalog_page": 7,
+      "source_pdf": "/Users/gautamp/Downloads/Arlau New catalog 2022. 7 (1).pdf",
+      "dimensions": "2440*1580*760mm Table:2440*700*760mm Bench:2440*300*460mm",
+      "image_ref": "R175",
+      "category": "Picnic Tables"
+    },
+    {
+      "public_model": "URB-PT-002",
+      "supplier": "Chongqing Arlau Civic Equipment Manufacturing Co., Ltd",
+      "supplier_model": "TB15",
+      "catalog_page": 7,
+      "source_pdf": "/Users/gautamp/Downloads/Arlau New catalog 2022. 7 (1).pdf",
+      "dimensions": "Table:2440*760*760mm Bench:1800*300*460mm",
+      "image_ref": "R165",
+      "category": "Picnic Tables"
+    },
+    {
+      "public_model": "URB-PT-003",
+      "supplier": "Chongqing Arlau Civic Equipment Manufacturing Co., Ltd",
+      "supplier_model": "TB14",
+      "catalog_page": 7,
+      "source_pdf": "/Users/gautamp/Downloads/Arlau New catalog 2022. 7 (1).pdf",
+      "dimensions": "2440*1580*760mm Table:2440*700*760mm Bench:2440*300*460mm",
+      "image_ref": "R167",
+      "category": "Picnic Tables"
+    },
+    {
+      "public_model": "URB-PT-004",
+      "supplier": "Chongqing Arlau Civic Equipment Manufacturing Co., Ltd",
+      "supplier_model": "TB17",
+      "catalog_page": 7,
+      "source_pdf": "/Users/gautamp/Downloads/Arlau New catalog 2022. 7 (1).pdf",
+      "dimensions": "Table:2135*760*760mm Bench:914*305*420mm",
+      "image_ref": "R169",
+      "category": "Picnic Tables"
+    },
+    {
+      "public_model": "URB-PT-005",
+      "supplier": "Chongqing Arlau Civic Equipment Manufacturing Co., Ltd",
+      "supplier_model": "TB16",
+      "catalog_page": 7,
+      "source_pdf": "/Users/gautamp/Downloads/Arlau New catalog 2022. 7 (1).pdf",
+      "dimensions": "1830*1580*760mm Table:1830*700*760mm Bench:1830*300*460mm",
+      "image_ref": "R171",
+      "category": "Picnic Tables"
+    },
+    {
+      "public_model": "URB-PT-006",
+      "supplier": "Chongqing Arlau Civic Equipment Manufacturing Co., Ltd",
+      "supplier_model": "TB13",
+      "catalog_page": 7,
+      "source_pdf": "/Users/gautamp/Downloads/Arlau New catalog 2022. 7 (1).pdf",
+      "dimensions": "2440*1580*760mm Table:2440*700*760mm Bench:2440*300*460mm",
+      "image_ref": "R173",
+      "category": "Picnic Tables"
+    },
+    {
+      "public_model": "URB-PT-007",
+      "supplier": "Chongqing Arlau Civic Equipment Manufacturing Co., Ltd",
+      "supplier_model": "TB12",
+      "catalog_page": 7,
+      "source_pdf": "/Users/gautamp/Downloads/Arlau New catalog 2022. 7 (1).pdf",
+      "dimensions": "2440*1580*760mm Table:2440*700*760mm Bench:2440*300*460mm",
+      "image_ref": "R172",
+      "category": "Picnic Tables"
+    },
+    {
+      "public_model": "URB-PT-008",
+      "supplier": "Chongqing Arlau Civic Equipment Manufacturing Co., Ltd",
+      "supplier_model": "TB19",
+      "catalog_page": 8,
+      "source_pdf": "/Users/gautamp/Downloads/Arlau New catalog 2022. 7 (1).pdf",
+      "dimensions": "\u03c62000*760mm Table: \u03c61170*760mm Bench:950*255*460mm",
+      "image_ref": "R183",
+      "category": "Picnic Tables"
+    },
+    {
+      "public_model": "URB-PT-009",
+      "supplier": "Chongqing Arlau Civic Equipment Manufacturing Co., Ltd",
+      "supplier_model": "TB20",
+      "catalog_page": 8,
+      "source_pdf": "/Users/gautamp/Downloads/Arlau New catalog 2022. 7 (1).pdf",
+      "dimensions": "Table: \u03c61170*760mm Bench:950*255*460mm",
+      "image_ref": "R189",
+      "category": "Picnic Tables"
+    },
+    {
+      "public_model": "URB-PT-010",
+      "supplier": "Chongqing Arlau Civic Equipment Manufacturing Co., Ltd",
+      "supplier_model": "TB18",
+      "catalog_page": 8,
+      "source_pdf": "/Users/gautamp/Downloads/Arlau New catalog 2022. 7 (1).pdf",
+      "dimensions": "\u03c62000*760mm Table: \u03c61170*760mm Bench:950*255*460mm Umbrella: \u03c62700mm",
+      "image_ref": "R184",
+      "category": "Picnic Tables"
+    },
+    {
+      "public_model": "URB-PT-011",
+      "supplier": "Chongqing Arlau Civic Equipment Manufacturing Co., Ltd",
+      "supplier_model": "TB21",
+      "catalog_page": 8,
+      "source_pdf": "/Users/gautamp/Downloads/Arlau New catalog 2022. 7 (1).pdf",
+      "dimensions": "\u03c62000*760mm Table: \u03c61170*760mm Bench:950*255*460mm",
+      "image_ref": "R194",
+      "category": "Picnic Tables"
+    },
+    {
+      "public_model": "URB-PT-012",
+      "supplier": "Chongqing Arlau Civic Equipment Manufacturing Co., Ltd",
+      "supplier_model": "TB22",
+      "catalog_page": 8,
+      "source_pdf": "/Users/gautamp/Downloads/Arlau New catalog 2022. 7 (1).pdf",
+      "dimensions": "1980*1980*750mm Table: \u03c6900mm*750mm Bench: \u03c6360*400mm",
+      "image_ref": "R196",
+      "category": "Picnic Tables"
+    },
+    {
+      "public_model": "URB-PT-013",
+      "supplier": "Chongqing Arlau Civic Equipment Manufacturing Co., Ltd",
+      "supplier_model": "TB23",
+      "catalog_page": 8,
+      "source_pdf": "/Users/gautamp/Downloads/Arlau New catalog 2022. 7 (1).pdf",
+      "dimensions": "Table:950*950*750mm Bench:950*250*400mm",
+      "image_ref": "R200",
+      "category": "Picnic Tables"
+    },
+    {
+      "public_model": "URB-PT-014",
+      "supplier": "Chongqing Arlau Civic Equipment Manufacturing Co., Ltd",
+      "supplier_model": "TB24",
+      "catalog_page": 8,
+      "source_pdf": "/Users/gautamp/Downloads/Arlau New catalog 2022. 7 (1).pdf",
+      "dimensions": "Table: \u03c61200*750mm Bench:535*660*890mm",
+      "image_ref": "R198",
+      "category": "Picnic Tables"
+    },
+    {
+      "public_model": "URB-PT-015",
+      "supplier": "Chongqing Arlau Civic Equipment Manufacturing Co., Ltd",
+      "supplier_model": "TB25",
+      "catalog_page": 8,
+      "source_pdf": "/Users/gautamp/Downloads/Arlau New catalog 2022. 7 (1).pdf",
+      "dimensions": "\u03c62250*760mm Table: \u03c61050*H760mm Bench:360*400*500mm",
+      "image_ref": "R201",
+      "category": "Picnic Tables"
+    },
+    {
+      "public_model": "URB-PT-016",
+      "supplier": "Chongqing Arlau Civic Equipment Manufacturing Co., Ltd",
+      "supplier_model": "TB26",
+      "catalog_page": 8,
+      "source_pdf": "/Users/gautamp/Downloads/Arlau New catalog 2022. 7 (1).pdf",
+      "dimensions": "\u03c62410*940mm Table: \u03c61050mm*760mm Bench:535*660*940mm",
+      "image_ref": "R202",
+      "category": "Picnic Tables"
+    },
+    {
+      "public_model": "URB-PT-017",
+      "supplier": "Chongqing Arlau Civic Equipment Manufacturing Co., Ltd",
+      "supplier_model": "TB33",
+      "catalog_page": 9,
+      "source_pdf": "/Users/gautamp/Downloads/Arlau New catalog 2022. 7 (1).pdf",
+      "dimensions": "\u03c62000*750mm Table: \u03c61000*750mm Bench:915*300*440mm",
+      "image_ref": "R209",
+      "category": "Picnic Tables"
+    },
+    {
+      "public_model": "URB-PT-018",
+      "supplier": "Chongqing Arlau Civic Equipment Manufacturing Co., Ltd",
+      "supplier_model": "TB34",
+      "catalog_page": 9,
+      "source_pdf": "/Users/gautamp/Downloads/Arlau New catalog 2022. 7 (1).pdf",
+      "dimensions": "\u03c62000*750mm Table: \u03c61000*750mm Bench:915*300*440mm",
+      "image_ref": "R211",
+      "category": "Picnic Tables"
+    },
+    {
+      "public_model": "URB-PT-019",
+      "supplier": "Chongqing Arlau Civic Equipment Manufacturing Co., Ltd",
+      "supplier_model": "TB37",
+      "catalog_page": 9,
+      "source_pdf": "/Users/gautamp/Downloads/Arlau New catalog 2022. 7 (1).pdf",
+      "dimensions": "2000*2000*760mm Table:1000*1000*760mm Bench:915*300*460mm",
+      "image_ref": "R214",
+      "category": "Picnic Tables"
+    },
+    {
+      "public_model": "URB-PT-020",
+      "supplier": "Chongqing Arlau Civic Equipment Manufacturing Co., Ltd",
+      "supplier_model": "TB38",
+      "catalog_page": 9,
+      "source_pdf": "/Users/gautamp/Downloads/Arlau New catalog 2022. 7 (1).pdf",
+      "dimensions": "Table:800*800*740mm Bench:800*350*440mm",
+      "image_ref": "R213",
+      "category": "Picnic Tables"
+    },
+    {
+      "public_model": "URB-PT-021",
+      "supplier": "Chongqing Arlau Civic Equipment Manufacturing Co., Ltd",
+      "supplier_model": "TB35",
+      "catalog_page": 9,
+      "source_pdf": "/Users/gautamp/Downloads/Arlau New catalog 2022. 7 (1).pdf",
+      "dimensions": "2000*2000*760mm Table:1170*1170*760mm Bench:915*255*460mm",
+      "image_ref": "R218",
+      "category": "Picnic Tables"
+    },
+    {
+      "public_model": "URB-PT-022",
+      "supplier": "Chongqing Arlau Civic Equipment Manufacturing Co., Ltd",
+      "supplier_model": "TB36",
+      "catalog_page": 9,
+      "source_pdf": "/Users/gautamp/Downloads/Arlau New catalog 2022. 7 (1).pdf",
+      "dimensions": "\u03c62000*760mm Table: \u03c61000*760mm Bench:915*300*460mm",
+      "image_ref": "R216",
+      "category": "Picnic Tables"
+    },
+    {
+      "public_model": "URB-PT-023",
+      "supplier": "Chongqing Arlau Civic Equipment Manufacturing Co., Ltd",
+      "supplier_model": "TB31",
+      "catalog_page": 9,
+      "source_pdf": "/Users/gautamp/Downloads/Arlau New catalog 2022. 7 (1).pdf",
+      "dimensions": "2000*2000*760mm Table:1000*1000*760mm Bench:915*255*460mm",
+      "image_ref": "R220",
+      "category": "Picnic Tables"
+    },
+    {
+      "public_model": "URB-PT-024",
+      "supplier": "Chongqing Arlau Civic Equipment Manufacturing Co., Ltd",
+      "supplier_model": "TB32",
+      "catalog_page": 9,
+      "source_pdf": "/Users/gautamp/Downloads/Arlau New catalog 2022. 7 (1).pdf",
+      "dimensions": "2000*2000*760mm Table:1000*1000*760mm Bench:915*255*460mm",
+      "image_ref": "R219",
+      "category": "Picnic Tables"
+    },
+    {
+      "public_model": "URB-PT-025",
+      "supplier": "Chongqing Arlau Civic Equipment Manufacturing Co., Ltd",
+      "supplier_model": "TB27",
+      "catalog_page": 9,
+      "source_pdf": "/Users/gautamp/Downloads/Arlau New catalog 2022. 7 (1).pdf",
+      "dimensions": "2000*2000*760mm Table:1170*1170*760mm Bench:915*255*460mm",
+      "image_ref": "R222",
+      "category": "Picnic Tables"
+    },
+    {
+      "public_model": "URB-PT-026",
+      "supplier": "Chongqing Arlau Civic Equipment Manufacturing Co., Ltd",
+      "supplier_model": "TB28",
+      "catalog_page": 9,
+      "source_pdf": "/Users/gautamp/Downloads/Arlau New catalog 2022. 7 (1).pdf",
+      "dimensions": "2000*2000*760mm Table:1170*1170*760mm Bench:915*255*460mm",
+      "image_ref": "R224",
+      "category": "Picnic Tables"
+    },
+    {
+      "public_model": "URB-PT-027",
+      "supplier": "Chongqing Arlau Civic Equipment Manufacturing Co., Ltd",
+      "supplier_model": "TB29",
+      "catalog_page": 9,
+      "source_pdf": "/Users/gautamp/Downloads/Arlau New catalog 2022. 7 (1).pdf",
+      "dimensions": "2000*2000*760mm Table:1170*1170*760mm Bench:915*255*460mm",
+      "image_ref": "R226",
+      "category": "Picnic Tables"
+    },
+    {
+      "public_model": "URB-PT-028",
+      "supplier": "Chongqing Arlau Civic Equipment Manufacturing Co., Ltd",
+      "supplier_model": "TB30",
+      "catalog_page": 9,
+      "source_pdf": "/Users/gautamp/Downloads/Arlau New catalog 2022. 7 (1).pdf",
+      "dimensions": "2000*2000*760mm Table:1000*1000*760mm Bench:915*255*460mm",
+      "image_ref": "R225",
+      "category": "Picnic Tables"
+    },
+    {
+      "public_model": "URB-PT-029",
+      "supplier": "Chongqing Arlau Civic Equipment Manufacturing Co., Ltd",
+      "supplier_model": "TB48",
+      "catalog_page": 10,
+      "source_pdf": "/Users/gautamp/Downloads/Arlau New catalog 2022. 7 (1).pdf",
+      "dimensions": "1800*1500*760mm",
+      "image_ref": "R240",
+      "category": "Picnic Tables"
+    },
+    {
+      "public_model": "URB-PT-030",
+      "supplier": "Chongqing Arlau Civic Equipment Manufacturing Co., Ltd",
+      "supplier_model": "TB49",
+      "catalog_page": 10,
+      "source_pdf": "/Users/gautamp/Downloads/Arlau New catalog 2022. 7 (1).pdf",
+      "dimensions": "Table:1800*720*760mm Bench:1600*360*460mm Chair:610*580*810mm",
+      "image_ref": "R244",
+      "category": "Picnic Tables"
+    },
+    {
+      "public_model": "URB-PT-031",
+      "supplier": "Chongqing Arlau Civic Equipment Manufacturing Co., Ltd",
+      "supplier_model": "TB42",
+      "catalog_page": 10,
+      "source_pdf": "/Users/gautamp/Downloads/Arlau New catalog 2022. 7 (1).pdf",
+      "dimensions": "610*580*810mm",
+      "image_ref": "R239",
+      "category": "Picnic Tables"
+    },
+    {
+      "public_model": "URB-PT-032",
+      "supplier": "Chongqing Arlau Civic Equipment Manufacturing Co., Ltd",
+      "supplier_model": "TB44",
+      "catalog_page": 10,
+      "source_pdf": "/Users/gautamp/Downloads/Arlau New catalog 2022. 7 (1).pdf",
+      "dimensions": "730*540*580mm",
+      "image_ref": "R237",
+      "category": "Picnic Tables"
+    },
+    {
+      "public_model": "URB-PT-033",
+      "supplier": "Chongqing Arlau Civic Equipment Manufacturing Co., Ltd",
+      "supplier_model": "TB43",
+      "catalog_page": 10,
+      "source_pdf": "/Users/gautamp/Downloads/Arlau New catalog 2022. 7 (1).pdf",
+      "dimensions": "610*580*810mm",
+      "image_ref": "R246",
+      "category": "Picnic Tables"
+    },
+    {
+      "public_model": "URB-PT-034",
+      "supplier": "Chongqing Arlau Civic Equipment Manufacturing Co., Ltd",
+      "supplier_model": "TB39",
+      "catalog_page": 10,
+      "source_pdf": "/Users/gautamp/Downloads/Arlau New catalog 2022. 7 (1).pdf",
+      "dimensions": "610*610*800mm",
+      "image_ref": "R243",
+      "category": "Picnic Tables"
+    },
+    {
+      "public_model": "URB-PT-035",
+      "supplier": "Chongqing Arlau Civic Equipment Manufacturing Co., Ltd",
+      "supplier_model": "TB41",
+      "catalog_page": 10,
+      "source_pdf": "/Users/gautamp/Downloads/Arlau New catalog 2022. 7 (1).pdf",
+      "dimensions": "610*545*810mm",
+      "image_ref": "R241",
+      "category": "Picnic Tables"
+    },
+    {
+      "public_model": "URB-PT-036",
+      "supplier": "Chongqing Arlau Civic Equipment Manufacturing Co., Ltd",
+      "supplier_model": "TB40",
+      "catalog_page": 10,
+      "source_pdf": "/Users/gautamp/Downloads/Arlau New catalog 2022. 7 (1).pdf",
+      "dimensions": "610*610*800mm",
+      "image_ref": "R242",
+      "category": "Picnic Tables"
+    },
+    {
+      "public_model": "URB-PT-037",
+      "supplier": "Chongqing Arlau Civic Equipment Manufacturing Co., Ltd",
+      "supplier_model": "TB45",
+      "catalog_page": 10,
+      "source_pdf": "/Users/gautamp/Downloads/Arlau New catalog 2022. 7 (1).pdf",
+      "dimensions": "\u03a6600*730mm",
+      "image_ref": "R245",
+      "category": "Picnic Tables"
+    },
+    {
+      "public_model": "URB-PT-038",
+      "supplier": "Chongqing Arlau Civic Equipment Manufacturing Co., Ltd",
+      "supplier_model": "TB46",
+      "catalog_page": 10,
+      "source_pdf": "/Users/gautamp/Downloads/Arlau New catalog 2022. 7 (1).pdf",
+      "dimensions": "600*600*730mm",
+      "image_ref": "R235",
+      "category": "Picnic Tables"
+    },
+    {
+      "public_model": "URB-PT-039",
+      "supplier": "Chongqing Arlau Civic Equipment Manufacturing Co., Ltd",
+      "supplier_model": "TB47",
+      "catalog_page": 10,
+      "source_pdf": "/Users/gautamp/Downloads/Arlau New catalog 2022. 7 (1).pdf",
+      "dimensions": "\u03a6600*730mm",
+      "image_ref": "R233",
+      "category": "Picnic Tables"
+    },
+    {
+      "public_model": "URB-PT-040",
+      "supplier": "Chongqing Arlau Civic Equipment Manufacturing Co., Ltd",
+      "supplier_model": "TB58",
+      "catalog_page": 11,
+      "source_pdf": "/Users/gautamp/Downloads/Arlau New catalog 2022. 7 (1).pdf",
+      "dimensions": "Table:1800*800*760mm Bench:1800*420*460mm",
+      "image_ref": "R258",
+      "category": "Picnic Tables"
+    },
+    {
+      "public_model": "URB-PT-041",
+      "supplier": "Chongqing Arlau Civic Equipment Manufacturing Co., Ltd",
+      "supplier_model": "TB59",
+      "catalog_page": 11,
+      "source_pdf": "/Users/gautamp/Downloads/Arlau New catalog 2022. 7 (1).pdf",
+      "dimensions": "1800*1740*750mm Table:1800*700*750mm Bench:1800*360*460mm",
+      "image_ref": "R257",
+      "category": "Picnic Tables"
+    },
+    {
+      "public_model": "URB-PT-042",
+      "supplier": "Chongqing Arlau Civic Equipment Manufacturing Co., Ltd",
+      "supplier_model": "TB60",
+      "catalog_page": 11,
+      "source_pdf": "/Users/gautamp/Downloads/Arlau New catalog 2022. 7 (1).pdf",
+      "dimensions": "Table:1800*800*760mm Bench:1800*420*460mm",
+      "image_ref": "R263",
+      "category": "Picnic Tables"
+    },
+    {
+      "public_model": "URB-PT-043",
+      "supplier": "Chongqing Arlau Civic Equipment Manufacturing Co., Ltd",
+      "supplier_model": "TB57",
+      "catalog_page": 11,
+      "source_pdf": "/Users/gautamp/Downloads/Arlau New catalog 2022. 7 (1).pdf",
+      "dimensions": "1800*1600*750mm Table:1800*700*750mm Bench:1800*280*440mm",
+      "image_ref": "R266",
+      "category": "Picnic Tables"
+    },
+    {
+      "public_model": "URB-PT-044",
+      "supplier": "Chongqing Arlau Civic Equipment Manufacturing Co., Ltd",
+      "supplier_model": "TB56",
+      "catalog_page": 11,
+      "source_pdf": "/Users/gautamp/Downloads/Arlau New catalog 2022. 7 (1).pdf",
+      "dimensions": "1800*1570*760mm Table:1800*690*760mm Bench:1800*290*430mm",
+      "image_ref": "R265",
+      "category": "Picnic Tables"
+    },
+    {
+      "public_model": "URB-PT-045",
+      "supplier": "Chongqing Arlau Civic Equipment Manufacturing Co., Ltd",
+      "supplier_model": "TB54",
+      "catalog_page": 11,
+      "source_pdf": "/Users/gautamp/Downloads/Arlau New catalog 2022. 7 (1).pdf",
+      "dimensions": "1800*1600*750mm Table:1800*700*750mm Bench:1800*280*440mm",
+      "image_ref": "R268",
+      "category": "Picnic Tables"
+    },
+    {
+      "public_model": "URB-PT-046",
+      "supplier": "Chongqing Arlau Civic Equipment Manufacturing Co., Ltd",
+      "supplier_model": "TB55",
+      "catalog_page": 11,
+      "source_pdf": "/Users/gautamp/Downloads/Arlau New catalog 2022. 7 (1).pdf",
+      "dimensions": "1800*1600*750mm Table:1800*700*750mm Bench:1800*280*440mm",
+      "image_ref": "R270",
+      "category": "Picnic Tables"
+    },
+    {
+      "public_model": "URB-PT-047",
+      "supplier": "Chongqing Arlau Civic Equipment Manufacturing Co., Ltd",
+      "supplier_model": "TB50",
+      "catalog_page": 11,
+      "source_pdf": "/Users/gautamp/Downloads/Arlau New catalog 2022. 7 (1).pdf",
+      "dimensions": "1800*1600*750mm Table:1800*700*750mm Bench:1800*280*440mm",
+      "image_ref": "R273",
+      "category": "Picnic Tables"
+    },
+    {
+      "public_model": "URB-PT-048",
+      "supplier": "Chongqing Arlau Civic Equipment Manufacturing Co., Ltd",
+      "supplier_model": "TB51",
+      "catalog_page": 11,
+      "source_pdf": "/Users/gautamp/Downloads/Arlau New catalog 2022. 7 (1).pdf",
+      "dimensions": "1800*1600*750mm Table:1800*700*750mm Bench:1800*280*440mm",
+      "image_ref": "R271",
+      "category": "Picnic Tables"
+    },
+    {
+      "public_model": "URB-PT-049",
+      "supplier": "Chongqing Arlau Civic Equipment Manufacturing Co., Ltd",
+      "supplier_model": "TB52",
+      "catalog_page": 11,
+      "source_pdf": "/Users/gautamp/Downloads/Arlau New catalog 2022. 7 (1).pdf",
+      "dimensions": "1800*1600*750mm Table:1800*700*750mm Bench:1800*280*440mm",
+      "image_ref": "R274",
+      "category": "Picnic Tables"
+    },
+    {
+      "public_model": "URB-PT-050",
+      "supplier": "Chongqing Arlau Civic Equipment Manufacturing Co., Ltd",
+      "supplier_model": "TB53",
+      "catalog_page": 11,
+      "source_pdf": "/Users/gautamp/Downloads/Arlau New catalog 2022. 7 (1).pdf",
+      "dimensions": "1600*1600*760mm Table:800*800*760mm Bench:915*290*440mm",
+      "image_ref": "R275",
+      "category": "Picnic Tables"
+    },
+    {
+      "public_model": "URB-BN-001",
+      "supplier": "Chongqing Arlau Civic Equipment Manufacturing Co., Ltd",
+      "supplier_model": "FS11",
+      "catalog_page": 12,
+      "source_pdf": "/Users/gautamp/Downloads/Arlau New catalog 2022. 7 (1).pdf",
+      "dimensions": "1800*620*835mm",
+      "image_ref": "R282",
+      "category": "Outdoor Benches"
+    },
+    {
+      "public_model": "URB-BN-002",
+      "supplier": "Chongqing Arlau Civic Equipment Manufacturing Co., Ltd",
+      "supplier_model": "FS12",
+      "catalog_page": 12,
+      "source_pdf": "/Users/gautamp/Downloads/Arlau New catalog 2022. 7 (1).pdf",
+      "dimensions": "1800*400*450mm",
+      "image_ref": "R283",
+      "category": "Outdoor Benches"
+    },
+    {
+      "public_model": "URB-BN-003",
+      "supplier": "Chongqing Arlau Civic Equipment Manufacturing Co., Ltd",
+      "supplier_model": "FS13",
+      "catalog_page": 12,
+      "source_pdf": "/Users/gautamp/Downloads/Arlau New catalog 2022. 7 (1).pdf",
+      "dimensions": "1800*300*450mm",
+      "image_ref": "R285",
+      "category": "Outdoor Benches"
+    },
+    {
+      "public_model": "URB-BN-004",
+      "supplier": "Chongqing Arlau Civic Equipment Manufacturing Co., Ltd",
+      "supplier_model": "FS14",
+      "catalog_page": 12,
+      "source_pdf": "/Users/gautamp/Downloads/Arlau New catalog 2022. 7 (1).pdf",
+      "dimensions": "1800*620*835mm",
+      "image_ref": "R286",
+      "category": "Outdoor Benches"
+    },
+    {
+      "public_model": "URB-BN-005",
+      "supplier": "Chongqing Arlau Civic Equipment Manufacturing Co., Ltd",
+      "supplier_model": "FS15",
+      "catalog_page": 12,
+      "source_pdf": "/Users/gautamp/Downloads/Arlau New catalog 2022. 7 (1).pdf",
+      "dimensions": "1800*620*835mm",
+      "image_ref": "R288",
+      "category": "Outdoor Benches"
+    },
+    {
+      "public_model": "URB-BN-006",
+      "supplier": "Chongqing Arlau Civic Equipment Manufacturing Co., Ltd",
+      "supplier_model": "FS16",
+      "catalog_page": 12,
+      "source_pdf": "/Users/gautamp/Downloads/Arlau New catalog 2022. 7 (1).pdf",
+      "dimensions": "3000*300*450mm",
+      "image_ref": "R290",
+      "category": "Outdoor Benches"
+    },
+    {
+      "public_model": "URB-BN-007",
+      "supplier": "Chongqing Arlau Civic Equipment Manufacturing Co., Ltd",
+      "supplier_model": "FS17",
+      "catalog_page": 12,
+      "source_pdf": "/Users/gautamp/Downloads/Arlau New catalog 2022. 7 (1).pdf",
+      "dimensions": "3000*620*835mm",
+      "image_ref": "R289",
+      "category": "Outdoor Benches"
+    },
+    {
+      "public_model": "URB-BN-008",
+      "supplier": "Chongqing Arlau Civic Equipment Manufacturing Co., Ltd",
+      "supplier_model": "FS19",
+      "catalog_page": 13,
+      "source_pdf": "/Users/gautamp/Downloads/Arlau New catalog 2022. 7 (1).pdf",
+      "dimensions": "1800*660*830mm",
+      "image_ref": "R297",
+      "category": "Outdoor Benches"
+    },
+    {
+      "public_model": "URB-BN-009",
+      "supplier": "Chongqing Arlau Civic Equipment Manufacturing Co., Ltd",
+      "supplier_model": "FS18",
+      "catalog_page": 13,
+      "source_pdf": "/Users/gautamp/Downloads/Arlau New catalog 2022. 7 (1).pdf",
+      "dimensions": "1800*630*930mm",
+      "image_ref": "R298",
+      "category": "Outdoor Benches"
+    },
+    {
+      "public_model": "URB-BN-010",
+      "supplier": "Chongqing Arlau Civic Equipment Manufacturing Co., Ltd",
+      "supplier_model": "FS21",
+      "catalog_page": 13,
+      "source_pdf": "/Users/gautamp/Downloads/Arlau New catalog 2022. 7 (1).pdf",
+      "dimensions": "1800*685*810mm",
+      "image_ref": "R301",
+      "category": "Outdoor Benches"
+    },
+    {
+      "public_model": "URB-BN-011",
+      "supplier": "Chongqing Arlau Civic Equipment Manufacturing Co., Ltd",
+      "supplier_model": "FS20",
+      "catalog_page": 13,
+      "source_pdf": "/Users/gautamp/Downloads/Arlau New catalog 2022. 7 (1).pdf",
+      "dimensions": "1800*590*865mm",
+      "image_ref": "R299",
+      "category": "Outdoor Benches"
+    },
+    {
+      "public_model": "URB-BN-012",
+      "supplier": "Chongqing Arlau Civic Equipment Manufacturing Co., Ltd",
+      "supplier_model": "FS22",
+      "catalog_page": 13,
+      "source_pdf": "/Users/gautamp/Downloads/Arlau New catalog 2022. 7 (1).pdf",
+      "dimensions": "1800*630*930mm",
+      "image_ref": "R302",
+      "category": "Outdoor Benches"
+    },
+    {
+      "public_model": "URB-BN-013",
+      "supplier": "Chongqing Arlau Civic Equipment Manufacturing Co., Ltd",
+      "supplier_model": "FS23",
+      "catalog_page": 13,
+      "source_pdf": "/Users/gautamp/Downloads/Arlau New catalog 2022. 7 (1).pdf",
+      "dimensions": "1800*665*840mm",
+      "image_ref": "R303",
+      "category": "Outdoor Benches"
+    },
+    {
+      "public_model": "URB-BN-014",
+      "supplier": "Chongqing Arlau Civic Equipment Manufacturing Co., Ltd",
+      "supplier_model": "FS25",
+      "catalog_page": 13,
+      "source_pdf": "/Users/gautamp/Downloads/Arlau New catalog 2022. 7 (1).pdf",
+      "dimensions": "1800*665*840mm",
+      "image_ref": "R304",
+      "category": "Outdoor Benches"
+    },
+    {
+      "public_model": "URB-BN-015",
+      "supplier": "Chongqing Arlau Civic Equipment Manufacturing Co., Ltd",
+      "supplier_model": "FS24",
+      "catalog_page": 13,
+      "source_pdf": "/Users/gautamp/Downloads/Arlau New catalog 2022. 7 (1).pdf",
+      "dimensions": "1800*630*930mm",
+      "image_ref": "R305",
+      "category": "Outdoor Benches"
+    },
+    {
+      "public_model": "URB-BN-016",
+      "supplier": "Chongqing Arlau Civic Equipment Manufacturing Co., Ltd",
+      "supplier_model": "FS33",
+      "catalog_page": 14,
+      "source_pdf": "/Users/gautamp/Downloads/Arlau New catalog 2022. 7 (1).pdf",
+      "dimensions": "2050*680*1110mm",
+      "image_ref": "R314",
+      "category": "Outdoor Benches"
+    },
+    {
+      "public_model": "URB-BN-017",
+      "supplier": "Chongqing Arlau Civic Equipment Manufacturing Co., Ltd",
+      "supplier_model": "FS32",
+      "catalog_page": 14,
+      "source_pdf": "/Users/gautamp/Downloads/Arlau New catalog 2022. 7 (1).pdf",
+      "dimensions": "2050*680*1110mm",
+      "image_ref": "R312",
+      "category": "Outdoor Benches"
+    },
+    {
+      "public_model": "URB-BN-018",
+      "supplier": "Chongqing Arlau Civic Equipment Manufacturing Co., Ltd",
+      "supplier_model": "FS30",
+      "catalog_page": 14,
+      "source_pdf": "/Users/gautamp/Downloads/Arlau New catalog 2022. 7 (1).pdf",
+      "dimensions": "1630*690*840mm",
+      "image_ref": "R316",
+      "category": "Outdoor Benches"
+    },
+    {
+      "public_model": "URB-BN-019",
+      "supplier": "Chongqing Arlau Civic Equipment Manufacturing Co., Ltd",
+      "supplier_model": "FS31",
+      "catalog_page": 14,
+      "source_pdf": "/Users/gautamp/Downloads/Arlau New catalog 2022. 7 (1).pdf",
+      "dimensions": "1400*690*840mm",
+      "image_ref": "R317",
+      "category": "Outdoor Benches"
+    },
+    {
+      "public_model": "URB-BN-020",
+      "supplier": "Chongqing Arlau Civic Equipment Manufacturing Co., Ltd",
+      "supplier_model": "FS29",
+      "catalog_page": 14,
+      "source_pdf": "/Users/gautamp/Downloads/Arlau New catalog 2022. 7 (1).pdf",
+      "dimensions": "1800*730*890mm",
+      "image_ref": "R320",
+      "category": "Outdoor Benches"
+    },
+    {
+      "public_model": "URB-BN-021",
+      "supplier": "Chongqing Arlau Civic Equipment Manufacturing Co., Ltd",
+      "supplier_model": "FS28",
+      "catalog_page": 14,
+      "source_pdf": "/Users/gautamp/Downloads/Arlau New catalog 2022. 7 (1).pdf",
+      "dimensions": "1600*610*825mm",
+      "image_ref": "R319",
+      "category": "Outdoor Benches"
+    },
+    {
+      "public_model": "URB-BN-022",
+      "supplier": "Chongqing Arlau Civic Equipment Manufacturing Co., Ltd",
+      "supplier_model": "FS26",
+      "catalog_page": 14,
+      "source_pdf": "/Users/gautamp/Downloads/Arlau New catalog 2022. 7 (1).pdf",
+      "dimensions": "1800*700*840mm",
+      "image_ref": "R321",
+      "category": "Outdoor Benches"
+    },
+    {
+      "public_model": "URB-BN-023",
+      "supplier": "Chongqing Arlau Civic Equipment Manufacturing Co., Ltd",
+      "supplier_model": "FS27",
+      "catalog_page": 14,
+      "source_pdf": "/Users/gautamp/Downloads/Arlau New catalog 2022. 7 (1).pdf",
+      "dimensions": "1800*665*840mm",
+      "image_ref": "R322",
+      "category": "Outdoor Benches"
+    },
+    {
+      "public_model": "URB-BN-024",
+      "supplier": "Chongqing Arlau Civic Equipment Manufacturing Co., Ltd",
+      "supplier_model": "FS37",
+      "catalog_page": 15,
+      "source_pdf": "/Users/gautamp/Downloads/Arlau New catalog 2022. 7 (1).pdf",
+      "dimensions": "1800*690*940mm",
+      "image_ref": "R329",
+      "category": "Outdoor Benches"
+    },
+    {
+      "public_model": "URB-BN-025",
+      "supplier": "Chongqing Arlau Civic Equipment Manufacturing Co., Ltd",
+      "supplier_model": "FS36",
+      "catalog_page": 15,
+      "source_pdf": "/Users/gautamp/Downloads/Arlau New catalog 2022. 7 (1).pdf",
+      "dimensions": "1800*700*860mm",
+      "image_ref": "R331",
+      "category": "Outdoor Benches"
+    },
+    {
+      "public_model": "URB-BN-026",
+      "supplier": "Chongqing Arlau Civic Equipment Manufacturing Co., Ltd",
+      "supplier_model": "FS38",
+      "catalog_page": 15,
+      "source_pdf": "/Users/gautamp/Downloads/Arlau New catalog 2022. 7 (1).pdf",
+      "dimensions": "2000*675*890mm",
+      "image_ref": "R332",
+      "category": "Outdoor Benches"
+    },
+    {
+      "public_model": "URB-BN-027",
+      "supplier": "Chongqing Arlau Civic Equipment Manufacturing Co., Ltd",
+      "supplier_model": "FS34",
+      "catalog_page": 15,
+      "source_pdf": "/Users/gautamp/Downloads/Arlau New catalog 2022. 7 (1).pdf",
+      "dimensions": "1800*660*830mm",
+      "image_ref": "R333",
+      "category": "Outdoor Benches"
+    },
+    {
+      "public_model": "URB-BN-028",
+      "supplier": "Chongqing Arlau Civic Equipment Manufacturing Co., Ltd",
+      "supplier_model": "FS35",
+      "catalog_page": 15,
+      "source_pdf": "/Users/gautamp/Downloads/Arlau New catalog 2022. 7 (1).pdf",
+      "dimensions": "1800*660*835mm",
+      "image_ref": "R334",
+      "category": "Outdoor Benches"
+    },
+    {
+      "public_model": "URB-BN-029",
+      "supplier": "Chongqing Arlau Civic Equipment Manufacturing Co., Ltd",
+      "supplier_model": "FS39",
+      "catalog_page": 16,
+      "source_pdf": "/Users/gautamp/Downloads/Arlau New catalog 2022. 7 (1).pdf",
+      "dimensions": "1800*560*600mm",
+      "image_ref": "R341",
+      "category": "Outdoor Benches"
+    },
+    {
+      "public_model": "URB-BN-030",
+      "supplier": "Chongqing Arlau Civic Equipment Manufacturing Co., Ltd",
+      "supplier_model": "FS40",
+      "catalog_page": 16,
+      "source_pdf": "/Users/gautamp/Downloads/Arlau New catalog 2022. 7 (1).pdf",
+      "dimensions": "1800*650*770mm",
+      "image_ref": "R342",
+      "category": "Outdoor Benches"
+    },
+    {
+      "public_model": "URB-BN-031",
+      "supplier": "Chongqing Arlau Civic Equipment Manufacturing Co., Ltd",
+      "supplier_model": "FS43",
+      "catalog_page": 16,
+      "source_pdf": "/Users/gautamp/Downloads/Arlau New catalog 2022. 7 (1).pdf",
+      "dimensions": "1800*615*440mm",
+      "image_ref": "R343",
+      "category": "Outdoor Benches"
+    },
+    {
+      "public_model": "URB-BN-032",
+      "supplier": "Chongqing Arlau Civic Equipment Manufacturing Co., Ltd",
+      "supplier_model": "FS44",
+      "catalog_page": 16,
+      "source_pdf": "/Users/gautamp/Downloads/Arlau New catalog 2022. 7 (1).pdf",
+      "dimensions": "1800*620*800mm",
+      "image_ref": "R344",
+      "category": "Outdoor Benches"
+    },
+    {
+      "public_model": "URB-BN-033",
+      "supplier": "Chongqing Arlau Civic Equipment Manufacturing Co., Ltd",
+      "supplier_model": "FS41",
+      "catalog_page": 16,
+      "source_pdf": "/Users/gautamp/Downloads/Arlau New catalog 2022. 7 (1).pdf",
+      "dimensions": "1800*620*440mm",
+      "image_ref": "R346",
+      "category": "Outdoor Benches"
+    },
+    {
+      "public_model": "URB-BN-034",
+      "supplier": "Chongqing Arlau Civic Equipment Manufacturing Co., Ltd",
+      "supplier_model": "FS42",
+      "catalog_page": 16,
+      "source_pdf": "/Users/gautamp/Downloads/Arlau New catalog 2022. 7 (1).pdf",
+      "dimensions": "1800*590*800mm",
+      "image_ref": "R345",
+      "category": "Outdoor Benches"
+    },
+    {
+      "public_model": "URB-BN-035",
+      "supplier": "Chongqing Arlau Civic Equipment Manufacturing Co., Ltd",
+      "supplier_model": "FS46",
+      "catalog_page": 16,
+      "source_pdf": "/Users/gautamp/Downloads/Arlau New catalog 2022. 7 (1).pdf",
+      "dimensions": "1800*580*870mm",
+      "image_ref": "R348",
+      "category": "Outdoor Benches"
+    },
+    {
+      "public_model": "URB-BN-036",
+      "supplier": "Chongqing Arlau Civic Equipment Manufacturing Co., Ltd",
+      "supplier_model": "FS45",
+      "catalog_page": 16,
+      "source_pdf": "/Users/gautamp/Downloads/Arlau New catalog 2022. 7 (1).pdf",
+      "dimensions": "1800*550*440mm",
+      "image_ref": "R347",
+      "category": "Outdoor Benches"
+    },
+    {
+      "public_model": "URB-BN-037",
+      "supplier": "Chongqing Arlau Civic Equipment Manufacturing Co., Ltd",
+      "supplier_model": "FS54",
+      "catalog_page": 17,
+      "source_pdf": "/Users/gautamp/Downloads/Arlau New catalog 2022. 7 (1).pdf",
+      "dimensions": "\u03c62000*522*790mm",
+      "image_ref": "R358",
+      "category": "Outdoor Benches"
+    },
+    {
+      "public_model": "URB-BN-038",
+      "supplier": "Chongqing Arlau Civic Equipment Manufacturing Co., Ltd",
+      "supplier_model": "FS53",
+      "catalog_page": 17,
+      "source_pdf": "/Users/gautamp/Downloads/Arlau New catalog 2022. 7 (1).pdf",
+      "dimensions": "1800*700*840mm",
+      "image_ref": "R355",
+      "category": "Outdoor Benches"
+    },
+    {
+      "public_model": "URB-BN-039",
+      "supplier": "Chongqing Arlau Civic Equipment Manufacturing Co., Ltd",
+      "supplier_model": "FS50",
+      "catalog_page": 17,
+      "source_pdf": "/Users/gautamp/Downloads/Arlau New catalog 2022. 7 (1).pdf",
+      "dimensions": "1600*620*850mm",
+      "image_ref": "R357",
+      "category": "Outdoor Benches"
+    },
+    {
+      "public_model": "URB-BN-040",
+      "supplier": "Chongqing Arlau Civic Equipment Manufacturing Co., Ltd",
+      "supplier_model": "FS49",
+      "catalog_page": 17,
+      "source_pdf": "/Users/gautamp/Downloads/Arlau New catalog 2022. 7 (1).pdf",
+      "dimensions": "7 persons:3810*570*795mm Single:450*570*795mm",
+      "image_ref": "R361",
+      "category": "Outdoor Benches"
+    },
+    {
+      "public_model": "URB-BN-041",
+      "supplier": "Chongqing Arlau Civic Equipment Manufacturing Co., Ltd",
+      "supplier_model": "FS52",
+      "catalog_page": 17,
+      "source_pdf": "/Users/gautamp/Downloads/Arlau New catalog 2022. 7 (1).pdf",
+      "dimensions": "1500*650*800mm",
+      "image_ref": "R359",
+      "category": "Outdoor Benches"
+    },
+    {
+      "public_model": "URB-BN-042",
+      "supplier": "Chongqing Arlau Civic Equipment Manufacturing Co., Ltd",
+      "supplier_model": "FS51",
+      "catalog_page": 17,
+      "source_pdf": "/Users/gautamp/Downloads/Arlau New catalog 2022. 7 (1).pdf",
+      "dimensions": "2060*570*525mm",
+      "image_ref": "R360",
+      "category": "Outdoor Benches"
+    },
+    {
+      "public_model": "URB-BN-043",
+      "supplier": "Chongqing Arlau Civic Equipment Manufacturing Co., Ltd",
+      "supplier_model": "FS48",
+      "catalog_page": 17,
+      "source_pdf": "/Users/gautamp/Downloads/Arlau New catalog 2022. 7 (1).pdf",
+      "dimensions": "1600*520*440mm",
+      "image_ref": "R354",
+      "category": "Outdoor Benches"
+    },
+    {
+      "public_model": "URB-BN-044",
+      "supplier": "Chongqing Arlau Civic Equipment Manufacturing Co., Ltd",
+      "supplier_model": "FS47",
+      "catalog_page": 17,
+      "source_pdf": "/Users/gautamp/Downloads/Arlau New catalog 2022. 7 (1).pdf",
+      "dimensions": "1800*770*645mm",
+      "image_ref": "R353",
+      "category": "Outdoor Benches"
+    },
+    {
+      "public_model": "URB-BN-045",
+      "supplier": "Chongqing Arlau Civic Equipment Manufacturing Co., Ltd",
+      "supplier_model": "FW15",
+      "catalog_page": 18,
+      "source_pdf": "/Users/gautamp/Downloads/Arlau New catalog 2022. 7 (1).pdf",
+      "dimensions": "1820*550*450mm",
+      "image_ref": "R371",
+      "category": "Outdoor Benches"
+    },
+    {
+      "public_model": "URB-BN-046",
+      "supplier": "Chongqing Arlau Civic Equipment Manufacturing Co., Ltd",
+      "supplier_model": "FW16",
+      "catalog_page": 18,
+      "source_pdf": "/Users/gautamp/Downloads/Arlau New catalog 2022. 7 (1).pdf",
+      "dimensions": "1820*650*770mm",
+      "image_ref": "R369",
+      "category": "Outdoor Benches"
+    },
+    {
+      "public_model": "URB-BN-047",
+      "supplier": "Chongqing Arlau Civic Equipment Manufacturing Co., Ltd",
+      "supplier_model": "FW11",
+      "catalog_page": 18,
+      "source_pdf": "/Users/gautamp/Downloads/Arlau New catalog 2022. 7 (1).pdf",
+      "dimensions": "2000*450*445mm",
+      "image_ref": "R373",
+      "category": "Outdoor Benches"
+    },
+    {
+      "public_model": "URB-BN-048",
+      "supplier": "Chongqing Arlau Civic Equipment Manufacturing Co., Ltd",
+      "supplier_model": "FW12",
+      "catalog_page": 18,
+      "source_pdf": "/Users/gautamp/Downloads/Arlau New catalog 2022. 7 (1).pdf",
+      "dimensions": "2000*600*785mm",
+      "image_ref": "R375",
+      "category": "Outdoor Benches"
+    },
+    {
+      "public_model": "URB-BN-049",
+      "supplier": "Chongqing Arlau Civic Equipment Manufacturing Co., Ltd",
+      "supplier_model": "FW13",
+      "catalog_page": 18,
+      "source_pdf": "/Users/gautamp/Downloads/Arlau New catalog 2022. 7 (1).pdf",
+      "dimensions": "1800*600*810mm",
+      "image_ref": "R376",
+      "category": "Outdoor Benches"
+    },
+    {
+      "public_model": "URB-BN-050",
+      "supplier": "Chongqing Arlau Civic Equipment Manufacturing Co., Ltd",
+      "supplier_model": "FW14",
+      "catalog_page": 18,
+      "source_pdf": "/Users/gautamp/Downloads/Arlau New catalog 2022. 7 (1).pdf",
+      "dimensions": "1800*630*850mm",
+      "image_ref": "R381",
+      "category": "Outdoor Benches"
+    },
+    {
+      "public_model": "URB-BN-051",
+      "supplier": "Chongqing Arlau Civic Equipment Manufacturing Co., Ltd",
+      "supplier_model": "FW17",
+      "catalog_page": 18,
+      "source_pdf": "/Users/gautamp/Downloads/Arlau New catalog 2022. 7 (1).pdf",
+      "dimensions": "1800*630*840mm",
+      "image_ref": "R378",
+      "category": "Outdoor Benches"
+    },
+    {
+      "public_model": "URB-BN-052",
+      "supplier": "Chongqing Arlau Civic Equipment Manufacturing Co., Ltd",
+      "supplier_model": "FW18",
+      "catalog_page": 18,
+      "source_pdf": "/Users/gautamp/Downloads/Arlau New catalog 2022. 7 (1).pdf",
+      "dimensions": "1800*650*800mm",
+      "image_ref": "R377",
+      "category": "Outdoor Benches"
+    },
+    {
+      "public_model": "URB-BN-053",
+      "supplier": "Chongqing Arlau Civic Equipment Manufacturing Co., Ltd",
+      "supplier_model": "FW19",
+      "catalog_page": 18,
+      "source_pdf": "/Users/gautamp/Downloads/Arlau New catalog 2022. 7 (1).pdf",
+      "dimensions": "1800*602*806mm",
+      "image_ref": "R380",
+      "category": "Outdoor Benches"
+    },
+    {
+      "public_model": "URB-BN-054",
+      "supplier": "Chongqing Arlau Civic Equipment Manufacturing Co., Ltd",
+      "supplier_model": "FW20",
+      "catalog_page": 18,
+      "source_pdf": "/Users/gautamp/Downloads/Arlau New catalog 2022. 7 (1).pdf",
+      "dimensions": "1800*650*800mm",
+      "image_ref": "R380",
+      "category": "Outdoor Benches"
+    },
+    {
+      "public_model": "URB-BN-055",
+      "supplier": "Chongqing Arlau Civic Equipment Manufacturing Co., Ltd",
+      "supplier_model": "FW21",
+      "catalog_page": 19,
+      "source_pdf": "/Users/gautamp/Downloads/Arlau New catalog 2022. 7 (1).pdf",
+      "dimensions": "1800*590*440mm",
+      "image_ref": "R389",
+      "category": "Outdoor Benches"
+    },
+    {
+      "public_model": "URB-BN-056",
+      "supplier": "Chongqing Arlau Civic Equipment Manufacturing Co., Ltd",
+      "supplier_model": "FW22",
+      "catalog_page": 19,
+      "source_pdf": "/Users/gautamp/Downloads/Arlau New catalog 2022. 7 (1).pdf",
+      "dimensions": "1800*730*900mm",
+      "image_ref": "R388",
+      "category": "Outdoor Benches"
+    },
+    {
+      "public_model": "URB-BN-057",
+      "supplier": "Chongqing Arlau Civic Equipment Manufacturing Co., Ltd",
+      "supplier_model": "FW27",
+      "catalog_page": 19,
+      "source_pdf": "/Users/gautamp/Downloads/Arlau New catalog 2022. 7 (1).pdf",
+      "dimensions": "1800*600*760mm",
+      "image_ref": "R394",
+      "category": "Outdoor Benches"
+    },
+    {
+      "public_model": "URB-BN-058",
+      "supplier": "Chongqing Arlau Civic Equipment Manufacturing Co., Ltd",
+      "supplier_model": "FW28",
+      "catalog_page": 19,
+      "source_pdf": "/Users/gautamp/Downloads/Arlau New catalog 2022. 7 (1).pdf",
+      "dimensions": "1800*620*830mm",
+      "image_ref": "R392",
+      "category": "Outdoor Benches"
+    },
+    {
+      "public_model": "URB-BN-059",
+      "supplier": "Chongqing Arlau Civic Equipment Manufacturing Co., Ltd",
+      "supplier_model": "FW23",
+      "catalog_page": 19,
+      "source_pdf": "/Users/gautamp/Downloads/Arlau New catalog 2022. 7 (1).pdf",
+      "dimensions": "1800*570*750mm",
+      "image_ref": "R395",
+      "category": "Outdoor Benches"
+    },
+    {
+      "public_model": "URB-BN-060",
+      "supplier": "Chongqing Arlau Civic Equipment Manufacturing Co., Ltd",
+      "supplier_model": "FW24",
+      "catalog_page": 19,
+      "source_pdf": "/Users/gautamp/Downloads/Arlau New catalog 2022. 7 (1).pdf",
+      "dimensions": "1800*580*740mm",
+      "image_ref": "R396",
+      "category": "Outdoor Benches"
+    },
+    {
+      "public_model": "URB-BN-061",
+      "supplier": "Chongqing Arlau Civic Equipment Manufacturing Co., Ltd",
+      "supplier_model": "FW25",
+      "catalog_page": 19,
+      "source_pdf": "/Users/gautamp/Downloads/Arlau New catalog 2022. 7 (1).pdf",
+      "dimensions": "1800*760*845mm",
+      "image_ref": "R398",
+      "category": "Outdoor Benches"
+    },
+    {
+      "public_model": "URB-BN-062",
+      "supplier": "Chongqing Arlau Civic Equipment Manufacturing Co., Ltd",
+      "supplier_model": "FW26",
+      "catalog_page": 19,
+      "source_pdf": "/Users/gautamp/Downloads/Arlau New catalog 2022. 7 (1).pdf",
+      "dimensions": "1800*700*860mm",
+      "image_ref": "R397",
+      "category": "Outdoor Benches"
+    },
+    {
+      "public_model": "URB-WN-001",
+      "supplier": "Chongqing Arlau Civic Equipment Manufacturing Co., Ltd",
+      "supplier_model": "BS19",
+      "catalog_page": 20,
+      "source_pdf": "/Users/gautamp/Downloads/Arlau New catalog 2022. 7 (1).pdf",
+      "dimensions": "1050*500*850mm",
+      "image_ref": "R405",
+      "category": "Trash Bins"
+    },
+    {
+      "public_model": "URB-WN-002",
+      "supplier": "Chongqing Arlau Civic Equipment Manufacturing Co., Ltd",
+      "supplier_model": "BS20",
+      "catalog_page": 20,
+      "source_pdf": "/Users/gautamp/Downloads/Arlau New catalog 2022. 7 (1).pdf",
+      "dimensions": "1050*500*1050mm",
+      "image_ref": "R406",
+      "category": "Trash Bins"
+    },
+    {
+      "public_model": "URB-WN-003",
+      "supplier": "Chongqing Arlau Civic Equipment Manufacturing Co., Ltd",
+      "supplier_model": "BS13",
+      "catalog_page": 20,
+      "source_pdf": "/Users/gautamp/Downloads/Arlau New catalog 2022. 7 (1).pdf",
+      "dimensions": "\u03a6400*780mm",
+      "image_ref": "R410",
+      "category": "Trash Bins"
+    },
+    {
+      "public_model": "URB-WN-004",
+      "supplier": "Chongqing Arlau Civic Equipment Manufacturing Co., Ltd",
+      "supplier_model": "BS15",
+      "catalog_page": 20,
+      "source_pdf": "/Users/gautamp/Downloads/Arlau New catalog 2022. 7 (1).pdf",
+      "dimensions": "\u03a6645*1110mm",
+      "image_ref": "R408",
+      "category": "Trash Bins"
+    },
+    {
+      "public_model": "URB-WN-005",
+      "supplier": "Chongqing Arlau Civic Equipment Manufacturing Co., Ltd",
+      "supplier_model": "BS14",
+      "catalog_page": 20,
+      "source_pdf": "/Users/gautamp/Downloads/Arlau New catalog 2022. 7 (1).pdf",
+      "dimensions": "\u03a6400*800mm",
+      "image_ref": "R411",
+      "category": "Trash Bins"
+    },
+    {
+      "public_model": "URB-WN-006",
+      "supplier": "Chongqing Arlau Civic Equipment Manufacturing Co., Ltd",
+      "supplier_model": "BS16",
+      "catalog_page": 20,
+      "source_pdf": "/Users/gautamp/Downloads/Arlau New catalog 2022. 7 (1).pdf",
+      "dimensions": "\u03a6710*1040mm",
+      "image_ref": "R413",
+      "category": "Trash Bins"
+    },
+    {
+      "public_model": "URB-WN-007",
+      "supplier": "Chongqing Arlau Civic Equipment Manufacturing Co., Ltd",
+      "supplier_model": "BS18",
+      "catalog_page": 20,
+      "source_pdf": "/Users/gautamp/Downloads/Arlau New catalog 2022. 7 (1).pdf",
+      "dimensions": "\u03a6615*1068mm",
+      "image_ref": "R412",
+      "category": "Trash Bins"
+    },
+    {
+      "public_model": "URB-WN-008",
+      "supplier": "Chongqing Arlau Civic Equipment Manufacturing Co., Ltd",
+      "supplier_model": "BS17",
+      "catalog_page": 20,
+      "source_pdf": "/Users/gautamp/Downloads/Arlau New catalog 2022. 7 (1).pdf",
+      "dimensions": "\u03a6600*910mm",
+      "image_ref": "R414",
+      "category": "Trash Bins"
+    },
+    {
+      "public_model": "URB-WN-009",
+      "supplier": "Chongqing Arlau Civic Equipment Manufacturing Co., Ltd",
+      "supplier_model": "BS11",
+      "catalog_page": 20,
+      "source_pdf": "/Users/gautamp/Downloads/Arlau New catalog 2022. 7 (1).pdf",
+      "dimensions": "\u03a6710*915mm",
+      "image_ref": "R418",
+      "category": "Trash Bins"
+    },
+    {
+      "public_model": "URB-WN-010",
+      "supplier": "Chongqing Arlau Civic Equipment Manufacturing Co., Ltd",
+      "supplier_model": "BS12",
+      "catalog_page": 20,
+      "source_pdf": "/Users/gautamp/Downloads/Arlau New catalog 2022. 7 (1).pdf",
+      "dimensions": "\u03a6710*1040mm",
+      "image_ref": "R416",
+      "category": "Trash Bins"
+    },
+    {
+      "public_model": "URB-WN-011",
+      "supplier": "Chongqing Arlau Civic Equipment Manufacturing Co., Ltd",
+      "supplier_model": "BS30",
+      "catalog_page": 21,
+      "source_pdf": "/Users/gautamp/Downloads/Arlau New catalog 2022. 7 (1).pdf",
+      "dimensions": "\u03a6655*1000mm",
+      "image_ref": "R425",
+      "category": "Trash Bins"
+    },
+    {
+      "public_model": "URB-WN-012",
+      "supplier": "Chongqing Arlau Civic Equipment Manufacturing Co., Ltd",
+      "supplier_model": "BS32",
+      "catalog_page": 21,
+      "source_pdf": "/Users/gautamp/Downloads/Arlau New catalog 2022. 7 (1).pdf",
+      "dimensions": "475* \u03a6400*1000mm",
+      "image_ref": "R428",
+      "category": "Trash Bins"
+    },
+    {
+      "public_model": "URB-WN-013",
+      "supplier": "Chongqing Arlau Civic Equipment Manufacturing Co., Ltd",
+      "supplier_model": "BS31",
+      "catalog_page": 21,
+      "source_pdf": "/Users/gautamp/Downloads/Arlau New catalog 2022. 7 (1).pdf",
+      "dimensions": "\u03a6400*800mm",
+      "image_ref": "R427",
+      "category": "Trash Bins"
+    },
+    {
+      "public_model": "URB-WN-014",
+      "supplier": "Chongqing Arlau Civic Equipment Manufacturing Co., Ltd",
+      "supplier_model": "BS36",
+      "catalog_page": 21,
+      "source_pdf": "/Users/gautamp/Downloads/Arlau New catalog 2022. 7 (1).pdf",
+      "dimensions": "1070*400*940mm",
+      "image_ref": "R431",
+      "category": "Trash Bins"
+    },
+    {
+      "public_model": "URB-WN-015",
+      "supplier": "Chongqing Arlau Civic Equipment Manufacturing Co., Ltd",
+      "supplier_model": "BS37",
+      "catalog_page": 21,
+      "source_pdf": "/Users/gautamp/Downloads/Arlau New catalog 2022. 7 (1).pdf",
+      "dimensions": "945*260*1000mm",
+      "image_ref": "R429",
+      "category": "Trash Bins"
+    },
+    {
+      "public_model": "URB-WN-016",
+      "supplier": "Chongqing Arlau Civic Equipment Manufacturing Co., Ltd",
+      "supplier_model": "BS24",
+      "catalog_page": 21,
+      "source_pdf": "/Users/gautamp/Downloads/Arlau New catalog 2022. 7 (1).pdf",
+      "dimensions": "\u03a6460*855mm",
+      "image_ref": "R434",
+      "category": "Trash Bins"
+    },
+    {
+      "public_model": "URB-WN-017",
+      "supplier": "Chongqing Arlau Civic Equipment Manufacturing Co., Ltd",
+      "supplier_model": "BS26",
+      "catalog_page": 21,
+      "source_pdf": "/Users/gautamp/Downloads/Arlau New catalog 2022. 7 (1).pdf",
+      "dimensions": "\u03a6580*1090mm",
+      "image_ref": "R433",
+      "category": "Trash Bins"
+    },
+    {
+      "public_model": "URB-WN-018",
+      "supplier": "Chongqing Arlau Civic Equipment Manufacturing Co., Ltd",
+      "supplier_model": "BS25",
+      "catalog_page": 21,
+      "source_pdf": "/Users/gautamp/Downloads/Arlau New catalog 2022. 7 (1).pdf",
+      "dimensions": "\u03a6580*840mm",
+      "image_ref": "R432",
+      "category": "Trash Bins"
+    },
+    {
+      "public_model": "URB-WN-019",
+      "supplier": "Chongqing Arlau Civic Equipment Manufacturing Co., Ltd",
+      "supplier_model": "BS28",
+      "catalog_page": 21,
+      "source_pdf": "/Users/gautamp/Downloads/Arlau New catalog 2022. 7 (1).pdf",
+      "dimensions": "\u03a6400*780mm",
+      "image_ref": "R436",
+      "category": "Trash Bins"
+    },
+    {
+      "public_model": "URB-WN-020",
+      "supplier": "Chongqing Arlau Civic Equipment Manufacturing Co., Ltd",
+      "supplier_model": "BS27",
+      "catalog_page": 21,
+      "source_pdf": "/Users/gautamp/Downloads/Arlau New catalog 2022. 7 (1).pdf",
+      "dimensions": "\u03a6580*850mm",
+      "image_ref": "R439",
+      "category": "Trash Bins"
+    },
+    {
+      "public_model": "URB-WN-021",
+      "supplier": "Chongqing Arlau Civic Equipment Manufacturing Co., Ltd",
+      "supplier_model": "BS29",
+      "catalog_page": 21,
+      "source_pdf": "/Users/gautamp/Downloads/Arlau New catalog 2022. 7 (1).pdf",
+      "dimensions": "\u03a6400*780mm",
+      "image_ref": "R438",
+      "category": "Trash Bins"
+    },
+    {
+      "public_model": "URB-WN-022",
+      "supplier": "Chongqing Arlau Civic Equipment Manufacturing Co., Ltd",
+      "supplier_model": "BS22",
+      "catalog_page": 21,
+      "source_pdf": "/Users/gautamp/Downloads/Arlau New catalog 2022. 7 (1).pdf",
+      "dimensions": "\u03a6550*900mm",
+      "image_ref": "R440",
+      "category": "Trash Bins"
+    },
+    {
+      "public_model": "URB-WN-023",
+      "supplier": "Chongqing Arlau Civic Equipment Manufacturing Co., Ltd",
+      "supplier_model": "BS21",
+      "catalog_page": 21,
+      "source_pdf": "/Users/gautamp/Downloads/Arlau New catalog 2022. 7 (1).pdf",
+      "dimensions": "\u03a6600*900mm",
+      "image_ref": "R441",
+      "category": "Trash Bins"
+    },
+    {
+      "public_model": "URB-WN-024",
+      "supplier": "Chongqing Arlau Civic Equipment Manufacturing Co., Ltd",
+      "supplier_model": "BS23",
+      "catalog_page": 21,
+      "source_pdf": "/Users/gautamp/Downloads/Arlau New catalog 2022. 7 (1).pdf",
+      "dimensions": "\u03a6450*780mm",
+      "image_ref": "R442",
+      "category": "Trash Bins"
+    },
+    {
+      "public_model": "URB-WN-025",
+      "supplier": "Chongqing Arlau Civic Equipment Manufacturing Co., Ltd",
+      "supplier_model": "BS33",
+      "catalog_page": 21,
+      "source_pdf": "/Users/gautamp/Downloads/Arlau New catalog 2022. 7 (1).pdf",
+      "dimensions": "\u03a6430*685mm",
+      "image_ref": "R445",
+      "category": "Trash Bins"
+    },
+    {
+      "public_model": "URB-WN-026",
+      "supplier": "Chongqing Arlau Civic Equipment Manufacturing Co., Ltd",
+      "supplier_model": "BS35",
+      "catalog_page": 21,
+      "source_pdf": "/Users/gautamp/Downloads/Arlau New catalog 2022. 7 (1).pdf",
+      "dimensions": "517*400*1005mm",
+      "image_ref": "R444",
+      "category": "Trash Bins"
+    },
+    {
+      "public_model": "URB-WN-027",
+      "supplier": "Chongqing Arlau Civic Equipment Manufacturing Co., Ltd",
+      "supplier_model": "BS34",
+      "catalog_page": 21,
+      "source_pdf": "/Users/gautamp/Downloads/Arlau New catalog 2022. 7 (1).pdf",
+      "dimensions": "\u03a6430*685mm",
+      "image_ref": "R446",
+      "category": "Trash Bins"
+    },
+    {
+      "public_model": "URB-WN-028",
+      "supplier": "Chongqing Arlau Civic Equipment Manufacturing Co., Ltd",
+      "supplier_model": "BS39",
+      "catalog_page": 22,
+      "source_pdf": "/Users/gautamp/Downloads/Arlau New catalog 2022. 7 (1).pdf",
+      "dimensions": "680*320*960mm",
+      "image_ref": "R454",
+      "category": "Trash Bins"
+    },
+    {
+      "public_model": "URB-WN-029",
+      "supplier": "Chongqing Arlau Civic Equipment Manufacturing Co., Ltd",
+      "supplier_model": "BS38",
+      "catalog_page": 22,
+      "source_pdf": "/Users/gautamp/Downloads/Arlau New catalog 2022. 7 (1).pdf",
+      "dimensions": "880\u00d7330\u00d7980mm",
+      "image_ref": "R453",
+      "category": "Trash Bins"
+    },
+    {
+      "public_model": "URB-WN-030",
+      "supplier": "Chongqing Arlau Civic Equipment Manufacturing Co., Ltd",
+      "supplier_model": "BS41",
+      "catalog_page": 22,
+      "source_pdf": "/Users/gautamp/Downloads/Arlau New catalog 2022. 7 (1).pdf",
+      "dimensions": "900\u00d7380\u00d7760mm",
+      "image_ref": "R458",
+      "category": "Trash Bins"
+    },
+    {
+      "public_model": "URB-WN-031",
+      "supplier": "Chongqing Arlau Civic Equipment Manufacturing Co., Ltd",
+      "supplier_model": "BS42",
+      "catalog_page": 22,
+      "source_pdf": "/Users/gautamp/Downloads/Arlau New catalog 2022. 7 (1).pdf",
+      "dimensions": "1200\u00d7380\u00d7760mm",
+      "image_ref": "R460",
+      "category": "Trash Bins"
+    },
+    {
+      "public_model": "URB-WN-032",
+      "supplier": "Chongqing Arlau Civic Equipment Manufacturing Co., Ltd",
+      "supplier_model": "BS40",
+      "catalog_page": 22,
+      "source_pdf": "/Users/gautamp/Downloads/Arlau New catalog 2022. 7 (1).pdf",
+      "dimensions": "1200\u00d7380\u00d7760mm",
+      "image_ref": "R456",
+      "category": "Trash Bins"
+    },
+    {
+      "public_model": "URB-WN-033",
+      "supplier": "Chongqing Arlau Civic Equipment Manufacturing Co., Ltd",
+      "supplier_model": "BS43",
+      "catalog_page": 23,
+      "source_pdf": "/Users/gautamp/Downloads/Arlau New catalog 2022. 7 (1).pdf",
+      "dimensions": "905*350*1010mm",
+      "image_ref": "R467",
+      "category": "Trash Bins"
+    },
+    {
+      "public_model": "URB-WN-034",
+      "supplier": "Chongqing Arlau Civic Equipment Manufacturing Co., Ltd",
+      "supplier_model": "BS49",
+      "catalog_page": 23,
+      "source_pdf": "/Users/gautamp/Downloads/Arlau New catalog 2022. 7 (1).pdf",
+      "dimensions": "925*350*1010mm",
+      "image_ref": "R468",
+      "category": "Trash Bins"
+    },
+    {
+      "public_model": "URB-WN-035",
+      "supplier": "Chongqing Arlau Civic Equipment Manufacturing Co., Ltd",
+      "supplier_model": "BS50",
+      "catalog_page": 23,
+      "source_pdf": "/Users/gautamp/Downloads/Arlau New catalog 2022. 7 (1).pdf",
+      "dimensions": "905*350*1010mm",
+      "image_ref": "R470",
+      "category": "Trash Bins"
+    },
+    {
+      "public_model": "URB-WN-036",
+      "supplier": "Chongqing Arlau Civic Equipment Manufacturing Co., Ltd",
+      "supplier_model": "BS47",
+      "catalog_page": 23,
+      "source_pdf": "/Users/gautamp/Downloads/Arlau New catalog 2022. 7 (1).pdf",
+      "dimensions": "1395*584*1500mm",
+      "image_ref": "R473",
+      "category": "Trash Bins"
+    },
+    {
+      "public_model": "URB-WN-037",
+      "supplier": "Chongqing Arlau Civic Equipment Manufacturing Co., Ltd",
+      "supplier_model": "BS48",
+      "catalog_page": 23,
+      "source_pdf": "/Users/gautamp/Downloads/Arlau New catalog 2022. 7 (1).pdf",
+      "dimensions": "880\u00d7330\u00d7980mm",
+      "image_ref": "R471",
+      "category": "Trash Bins"
+    },
+    {
+      "public_model": "URB-WN-038",
+      "supplier": "Chongqing Arlau Civic Equipment Manufacturing Co., Ltd",
+      "supplier_model": "BS46",
+      "catalog_page": 23,
+      "source_pdf": "/Users/gautamp/Downloads/Arlau New catalog 2022. 7 (1).pdf",
+      "dimensions": "500*500*1050mm",
+      "image_ref": "R475",
+      "category": "Trash Bins"
+    },
+    {
+      "public_model": "URB-WN-039",
+      "supplier": "Chongqing Arlau Civic Equipment Manufacturing Co., Ltd",
+      "supplier_model": "BS45",
+      "catalog_page": 23,
+      "source_pdf": "/Users/gautamp/Downloads/Arlau New catalog 2022. 7 (1).pdf",
+      "dimensions": "880\u00d7330\u00d7980mm",
+      "image_ref": "R477",
+      "category": "Trash Bins"
+    },
+    {
+      "public_model": "URB-WN-040",
+      "supplier": "Chongqing Arlau Civic Equipment Manufacturing Co., Ltd",
+      "supplier_model": "BS44",
+      "catalog_page": 23,
+      "source_pdf": "/Users/gautamp/Downloads/Arlau New catalog 2022. 7 (1).pdf",
+      "dimensions": "\u03a6630*890mm",
+      "image_ref": "R478",
+      "category": "Trash Bins"
+    },
+    {
+      "public_model": "URB-WN-041",
+      "supplier": "Chongqing Arlau Civic Equipment Manufacturing Co., Ltd",
+      "supplier_model": "BW21",
+      "catalog_page": 24,
+      "source_pdf": "/Users/gautamp/Downloads/Arlau New catalog 2022. 7 (1).pdf",
+      "dimensions": "1080*320*980mm",
+      "image_ref": "R486",
+      "category": "Trash Bins"
+    },
+    {
+      "public_model": "URB-WN-042",
+      "supplier": "Chongqing Arlau Civic Equipment Manufacturing Co., Ltd",
+      "supplier_model": "BW20",
+      "catalog_page": 24,
+      "source_pdf": "/Users/gautamp/Downloads/Arlau New catalog 2022. 7 (1).pdf",
+      "dimensions": "524*370*1000mm",
+      "image_ref": "R488",
+      "category": "Trash Bins"
+    },
+    {
+      "public_model": "URB-WN-043",
+      "supplier": "Chongqing Arlau Civic Equipment Manufacturing Co., Ltd",
+      "supplier_model": "BW22",
+      "catalog_page": 24,
+      "source_pdf": "/Users/gautamp/Downloads/Arlau New catalog 2022. 7 (1).pdf",
+      "dimensions": "905*350*1010mm",
+      "image_ref": "R489",
+      "category": "Trash Bins"
+    },
+    {
+      "public_model": "URB-WN-044",
+      "supplier": "Chongqing Arlau Civic Equipment Manufacturing Co., Ltd",
+      "supplier_model": "BW23",
+      "catalog_page": 24,
+      "source_pdf": "/Users/gautamp/Downloads/Arlau New catalog 2022. 7 (1).pdf",
+      "dimensions": "905*350*1010mm",
+      "image_ref": "R491",
+      "category": "Trash Bins"
+    },
+    {
+      "public_model": "URB-WN-045",
+      "supplier": "Chongqing Arlau Civic Equipment Manufacturing Co., Ltd",
+      "supplier_model": "BW25",
+      "catalog_page": 24,
+      "source_pdf": "/Users/gautamp/Downloads/Arlau New catalog 2022. 7 (1).pdf",
+      "dimensions": "1070*400*940mm",
+      "image_ref": "R493",
+      "category": "Trash Bins"
+    },
+    {
+      "public_model": "URB-WN-046",
+      "supplier": "Chongqing Arlau Civic Equipment Manufacturing Co., Ltd",
+      "supplier_model": "BW24",
+      "catalog_page": 24,
+      "source_pdf": "/Users/gautamp/Downloads/Arlau New catalog 2022. 7 (1).pdf",
+      "dimensions": "1435*400*835mm",
+      "image_ref": "R495",
+      "category": "Trash Bins"
+    },
+    {
+      "public_model": "URB-WN-047",
+      "supplier": "Chongqing Arlau Civic Equipment Manufacturing Co., Ltd",
+      "supplier_model": "BW19",
+      "catalog_page": 24,
+      "source_pdf": "/Users/gautamp/Downloads/Arlau New catalog 2022. 7 (1).pdf",
+      "dimensions": "390*390*940mm",
+      "image_ref": "R498",
+      "category": "Trash Bins"
+    },
+    {
+      "public_model": "URB-WN-048",
+      "supplier": "Chongqing Arlau Civic Equipment Manufacturing Co., Ltd",
+      "supplier_model": "BW17",
+      "catalog_page": 24,
+      "source_pdf": "/Users/gautamp/Downloads/Arlau New catalog 2022. 7 (1).pdf",
+      "dimensions": "508*300*1060mm",
+      "image_ref": "R500",
+      "category": "Trash Bins"
+    },
+    {
+      "public_model": "URB-WN-049",
+      "supplier": "Chongqing Arlau Civic Equipment Manufacturing Co., Ltd",
+      "supplier_model": "BW18",
+      "catalog_page": 24,
+      "source_pdf": "/Users/gautamp/Downloads/Arlau New catalog 2022. 7 (1).pdf",
+      "dimensions": "580*370*1055mm",
+      "image_ref": "R496",
+      "category": "Trash Bins"
+    },
+    {
+      "public_model": "URB-WN-050",
+      "supplier": "Chongqing Arlau Civic Equipment Manufacturing Co., Ltd",
+      "supplier_model": "BW16",
+      "catalog_page": 24,
+      "source_pdf": "/Users/gautamp/Downloads/Arlau New catalog 2022. 7 (1).pdf",
+      "dimensions": "450*450*750mm",
+      "image_ref": "R501",
+      "category": "Trash Bins"
+    },
+    {
+      "public_model": "URB-WN-051",
+      "supplier": "Chongqing Arlau Civic Equipment Manufacturing Co., Ltd",
+      "supplier_model": "BW14",
+      "catalog_page": 24,
+      "source_pdf": "/Users/gautamp/Downloads/Arlau New catalog 2022. 7 (1).pdf",
+      "dimensions": "\u03a6400*780mm",
+      "image_ref": "R504",
+      "category": "Trash Bins"
+    },
+    {
+      "public_model": "URB-WN-052",
+      "supplier": "Chongqing Arlau Civic Equipment Manufacturing Co., Ltd",
+      "supplier_model": "BW15",
+      "catalog_page": 24,
+      "source_pdf": "/Users/gautamp/Downloads/Arlau New catalog 2022. 7 (1).pdf",
+      "dimensions": "\u03a6400*800mm",
+      "image_ref": "R503",
+      "category": "Trash Bins"
+    },
+    {
+      "public_model": "URB-WN-053",
+      "supplier": "Chongqing Arlau Civic Equipment Manufacturing Co., Ltd",
+      "supplier_model": "BW13",
+      "catalog_page": 24,
+      "source_pdf": "/Users/gautamp/Downloads/Arlau New catalog 2022. 7 (1).pdf",
+      "dimensions": "\u03a6400*800mm",
+      "image_ref": "R509",
+      "category": "Trash Bins"
+    },
+    {
+      "public_model": "URB-WN-054",
+      "supplier": "Chongqing Arlau Civic Equipment Manufacturing Co., Ltd",
+      "supplier_model": "BW11",
+      "catalog_page": 24,
+      "source_pdf": "/Users/gautamp/Downloads/Arlau New catalog 2022. 7 (1).pdf",
+      "dimensions": "\u03a6500*785mm",
+      "image_ref": "R506",
+      "category": "Trash Bins"
+    },
+    {
+      "public_model": "URB-WN-055",
+      "supplier": "Chongqing Arlau Civic Equipment Manufacturing Co., Ltd",
+      "supplier_model": "BW12",
+      "catalog_page": 24,
+      "source_pdf": "/Users/gautamp/Downloads/Arlau New catalog 2022. 7 (1).pdf",
+      "dimensions": "\u03a6400*900mm",
+      "image_ref": "R508",
+      "category": "Trash Bins"
+    },
+    {
+      "public_model": "URB-PL-001",
+      "supplier": "Chongqing Arlau Civic Equipment Manufacturing Co., Ltd",
+      "supplier_model": "FB11",
+      "catalog_page": 25,
+      "source_pdf": "/Users/gautamp/Downloads/Arlau New catalog 2022. 7 (1).pdf",
+      "dimensions": "1500*600*600mm",
+      "image_ref": "R516",
+      "category": "Planters"
+    },
+    {
+      "public_model": "URB-PL-002",
+      "supplier": "Chongqing Arlau Civic Equipment Manufacturing Co., Ltd",
+      "supplier_model": "FB12",
+      "catalog_page": 25,
+      "source_pdf": "/Users/gautamp/Downloads/Arlau New catalog 2022. 7 (1).pdf",
+      "dimensions": "1000*1000*780mm",
+      "image_ref": "R521",
+      "category": "Planters"
+    },
+    {
+      "public_model": "URB-PL-003",
+      "supplier": "Chongqing Arlau Civic Equipment Manufacturing Co., Ltd",
+      "supplier_model": "FB13",
+      "catalog_page": 25,
+      "source_pdf": "/Users/gautamp/Downloads/Arlau New catalog 2022. 7 (1).pdf",
+      "dimensions": "\u03a61000*800*1180mm; \u03a6800*600*800mm; \u03a6600*400*780mm",
+      "image_ref": "R519",
+      "category": "Planters"
+    },
+    {
+      "public_model": "URB-PL-004",
+      "supplier": "Chongqing Arlau Civic Equipment Manufacturing Co., Ltd",
+      "supplier_model": "FB14",
+      "catalog_page": 25,
+      "source_pdf": "/Users/gautamp/Downloads/Arlau New catalog 2022. 7 (1).pdf",
+      "dimensions": "\u03a61200*700mm; \u03a61000*600mm; \u03a6800*500mm",
+      "image_ref": "R517",
+      "category": "Planters"
+    },
+    {
+      "public_model": "URB-PL-005",
+      "supplier": "Chongqing Arlau Civic Equipment Manufacturing Co., Ltd",
+      "supplier_model": "FB15",
+      "catalog_page": 25,
+      "source_pdf": "/Users/gautamp/Downloads/Arlau New catalog 2022. 7 (1).pdf",
+      "dimensions": "\u03a6800*800mm",
+      "image_ref": "R529",
+      "category": "Planters"
+    },
+    {
+      "public_model": "URB-PL-006",
+      "supplier": "Chongqing Arlau Civic Equipment Manufacturing Co., Ltd",
+      "supplier_model": "FB16",
+      "catalog_page": 25,
+      "source_pdf": "/Users/gautamp/Downloads/Arlau New catalog 2022. 7 (1).pdf",
+      "dimensions": "1500*600*600mm",
+      "image_ref": "R528",
+      "category": "Planters"
+    },
+    {
+      "public_model": "URB-PL-007",
+      "supplier": "Chongqing Arlau Civic Equipment Manufacturing Co., Ltd",
+      "supplier_model": "FB17",
+      "catalog_page": 25,
+      "source_pdf": "/Users/gautamp/Downloads/Arlau New catalog 2022. 7 (1).pdf",
+      "dimensions": "1200*500*800mm; 1200*500*500mm; 700*500*500mm",
+      "image_ref": "R527",
+      "category": "Planters"
+    },
+    {
+      "public_model": "URB-PL-008",
+      "supplier": "Chongqing Arlau Civic Equipment Manufacturing Co., Ltd",
+      "supplier_model": "FB18",
+      "catalog_page": 25,
+      "source_pdf": "/Users/gautamp/Downloads/Arlau New catalog 2022. 7 (1).pdf",
+      "dimensions": "800*800*980mm; 800*800*780mm; 800*800*580mm",
+      "image_ref": "R522",
+      "category": "Planters"
+    },
+    {
+      "public_model": "URB-PL-009",
+      "supplier": "Chongqing Arlau Civic Equipment Manufacturing Co., Ltd",
+      "supplier_model": "FB19",
+      "catalog_page": 25,
+      "source_pdf": "/Users/gautamp/Downloads/Arlau New catalog 2022. 7 (1).pdf",
+      "dimensions": "1200*800*1200mm",
+      "image_ref": "R524",
+      "category": "Planters"
+    },
+    {
+      "public_model": "URB-PL-010",
+      "supplier": "Chongqing Arlau Civic Equipment Manufacturing Co., Ltd",
+      "supplier_model": "FB20",
+      "catalog_page": 25,
+      "source_pdf": "/Users/gautamp/Downloads/Arlau New catalog 2022. 7 (1).pdf",
+      "dimensions": "1200*1200*1000mm",
+      "image_ref": "R526",
+      "category": "Planters"
+    },
+    {
+      "public_model": "URB-PL-011",
+      "supplier": "Chongqing Arlau Civic Equipment Manufacturing Co., Ltd",
+      "supplier_model": "FB21",
+      "catalog_page": 26,
+      "source_pdf": "/Users/gautamp/Downloads/Arlau New catalog 2022. 7 (1).pdf",
+      "dimensions": "800*600*980mm",
+      "image_ref": "R535",
+      "category": "Planters"
+    },
+    {
+      "public_model": "URB-PL-012",
+      "supplier": "Chongqing Arlau Civic Equipment Manufacturing Co., Ltd",
+      "supplier_model": "FB23",
+      "catalog_page": 26,
+      "source_pdf": "/Users/gautamp/Downloads/Arlau New catalog 2022. 7 (1).pdf",
+      "dimensions": "1000*1000*980mm",
+      "image_ref": "R536",
+      "category": "Planters"
+    },
+    {
+      "public_model": "URB-PL-013",
+      "supplier": "Chongqing Arlau Civic Equipment Manufacturing Co., Ltd",
+      "supplier_model": "FB25",
+      "catalog_page": 26,
+      "source_pdf": "/Users/gautamp/Downloads/Arlau New catalog 2022. 7 (1).pdf",
+      "dimensions": "2360*300*760mm 560*300*760mm 900*300*760mm",
+      "image_ref": "R537",
+      "category": "Planters"
+    },
+    {
+      "public_model": "URB-PL-014",
+      "supplier": "Chongqing Arlau Civic Equipment Manufacturing Co., Ltd",
+      "supplier_model": "FB22",
+      "catalog_page": 26,
+      "source_pdf": "/Users/gautamp/Downloads/Arlau New catalog 2022. 7 (1).pdf",
+      "dimensions": "600*600*980mm 1500*500*600mm 600*600*600mm",
+      "image_ref": "R538",
+      "category": "Planters"
+    },
+    {
+      "public_model": "URB-PL-015",
+      "supplier": "Chongqing Arlau Civic Equipment Manufacturing Co., Ltd",
+      "supplier_model": "FB24",
+      "catalog_page": 26,
+      "source_pdf": "/Users/gautamp/Downloads/Arlau New catalog 2022. 7 (1).pdf",
+      "dimensions": "1000*1000*980mm 1000*1000*780mm 1000*1000*580mm",
+      "image_ref": "R539",
+      "category": "Planters"
+    },
+    {
+      "public_model": "URB-PL-016",
+      "supplier": "Chongqing Arlau Civic Equipment Manufacturing Co., Ltd",
+      "supplier_model": "FB26",
+      "catalog_page": 26,
+      "source_pdf": "/Users/gautamp/Downloads/Arlau New catalog 2022. 7 (1).pdf",
+      "dimensions": "1500*400*900mm",
+      "image_ref": "R540",
+      "category": "Planters"
+    },
+    {
+      "public_model": "URB-PL-017",
+      "supplier": "Chongqing Arlau Civic Equipment Manufacturing Co., Ltd",
+      "supplier_model": "FB27",
+      "catalog_page": 26,
+      "source_pdf": "/Users/gautamp/Downloads/Arlau New catalog 2022. 7 (1).pdf",
+      "dimensions": "600*800*1500mm 1200*600*600mm",
+      "image_ref": "R541",
+      "category": "Planters"
+    },
+    {
+      "public_model": "URB-PL-018",
+      "supplier": "Chongqing Arlau Civic Equipment Manufacturing Co., Ltd",
+      "supplier_model": "FB28",
+      "catalog_page": 26,
+      "source_pdf": "/Users/gautamp/Downloads/Arlau New catalog 2022. 7 (1).pdf",
+      "dimensions": "450*450*900mm",
+      "image_ref": "R542",
+      "category": "Planters"
+    },
+    {
+      "public_model": "URB-PL-019",
+      "supplier": "Chongqing Arlau Civic Equipment Manufacturing Co., Ltd",
+      "supplier_model": "FB35",
+      "catalog_page": 27,
+      "source_pdf": "/Users/gautamp/Downloads/Arlau New catalog 2022. 7 (1).pdf",
+      "dimensions": "1000*1000*900mm",
+      "image_ref": "R553",
+      "category": "Planters"
+    },
+    {
+      "public_model": "URB-PL-020",
+      "supplier": "Chongqing Arlau Civic Equipment Manufacturing Co., Ltd",
+      "supplier_model": "FB39",
+      "catalog_page": 27,
+      "source_pdf": "/Users/gautamp/Downloads/Arlau New catalog 2022. 7 (1).pdf",
+      "dimensions": "800*400*600mm 600*600*800mm",
+      "image_ref": "R549",
+      "category": "Planters"
+    },
+    {
+      "public_model": "URB-PL-021",
+      "supplier": "Chongqing Arlau Civic Equipment Manufacturing Co., Ltd",
+      "supplier_model": "FB36",
+      "catalog_page": 27,
+      "source_pdf": "/Users/gautamp/Downloads/Arlau New catalog 2022. 7 (1).pdf",
+      "dimensions": "1200*1200*800mm",
+      "image_ref": "R552",
+      "category": "Planters"
+    },
+    {
+      "public_model": "URB-PL-022",
+      "supplier": "Chongqing Arlau Civic Equipment Manufacturing Co., Ltd",
+      "supplier_model": "FB37",
+      "catalog_page": 27,
+      "source_pdf": "/Users/gautamp/Downloads/Arlau New catalog 2022. 7 (1).pdf",
+      "dimensions": "\u03a6800*600mm 800*800*600mm 1200*1200*800mm",
+      "image_ref": "R550",
+      "category": "Planters"
+    },
+    {
+      "public_model": "URB-PL-023",
+      "supplier": "Chongqing Arlau Civic Equipment Manufacturing Co., Ltd",
+      "supplier_model": "FB38",
+      "catalog_page": 27,
+      "source_pdf": "/Users/gautamp/Downloads/Arlau New catalog 2022. 7 (1).pdf",
+      "dimensions": "1500*450*770mm 1000*450*1100mm 800*450*900mm",
+      "image_ref": "R551",
+      "category": "Planters"
+    },
+    {
+      "public_model": "URB-PL-024",
+      "supplier": "Chongqing Arlau Civic Equipment Manufacturing Co., Ltd",
+      "supplier_model": "FB29",
+      "catalog_page": 27,
+      "source_pdf": "/Users/gautamp/Downloads/Arlau New catalog 2022. 7 (1).pdf",
+      "dimensions": "1500*500*500mm",
+      "image_ref": "R554",
+      "category": "Planters"
+    },
+    {
+      "public_model": "URB-PL-025",
+      "supplier": "Chongqing Arlau Civic Equipment Manufacturing Co., Ltd",
+      "supplier_model": "FB30",
+      "catalog_page": 27,
+      "source_pdf": "/Users/gautamp/Downloads/Arlau New catalog 2022. 7 (1).pdf",
+      "dimensions": "1500*500*500mm",
+      "image_ref": "R556",
+      "category": "Planters"
+    },
+    {
+      "public_model": "URB-PL-026",
+      "supplier": "Chongqing Arlau Civic Equipment Manufacturing Co., Ltd",
+      "supplier_model": "FB31",
+      "catalog_page": 27,
+      "source_pdf": "/Users/gautamp/Downloads/Arlau New catalog 2022. 7 (1).pdf",
+      "dimensions": "\u03a6500*470mm 1800*450*470mm",
+      "image_ref": "R558",
+      "category": "Planters"
+    },
+    {
+      "public_model": "URB-PL-027",
+      "supplier": "Chongqing Arlau Civic Equipment Manufacturing Co., Ltd",
+      "supplier_model": "FB32",
+      "catalog_page": 27,
+      "source_pdf": "/Users/gautamp/Downloads/Arlau New catalog 2022. 7 (1).pdf",
+      "dimensions": "500*500*700mm",
+      "image_ref": "R560",
+      "category": "Planters"
+    },
+    {
+      "public_model": "URB-PL-028",
+      "supplier": "Chongqing Arlau Civic Equipment Manufacturing Co., Ltd",
+      "supplier_model": "FB33",
+      "catalog_page": 27,
+      "source_pdf": "/Users/gautamp/Downloads/Arlau New catalog 2022. 7 (1).pdf",
+      "dimensions": "1500*600*550mm",
+      "image_ref": "R561",
+      "category": "Planters"
+    },
+    {
+      "public_model": "URB-PL-029",
+      "supplier": "Chongqing Arlau Civic Equipment Manufacturing Co., Ltd",
+      "supplier_model": "FB34",
+      "catalog_page": 27,
+      "source_pdf": "/Users/gautamp/Downloads/Arlau New catalog 2022. 7 (1).pdf",
+      "dimensions": "1500*600*550mm 500*500*750mm 700*700*650mm",
+      "image_ref": "R562",
+      "category": "Planters"
+    },
+    {
+      "public_model": "URB-BR-001",
+      "supplier": "Chongqing Arlau Civic Equipment Manufacturing Co., Ltd",
+      "supplier_model": "BR11",
+      "catalog_page": 28,
+      "source_pdf": "/Users/gautamp/Downloads/Arlau New catalog 2022. 7 (1).pdf",
+      "dimensions": "760*254*850mm",
+      "image_ref": "R570",
+      "category": "Bike Racks"
+    },
+    {
+      "public_model": "URB-BR-002",
+      "supplier": "Chongqing Arlau Civic Equipment Manufacturing Co., Ltd",
+      "supplier_model": "BR12",
+      "catalog_page": 28,
+      "source_pdf": "/Users/gautamp/Downloads/Arlau New catalog 2022. 7 (1).pdf",
+      "dimensions": "900* \u03a648*800mm",
+      "image_ref": "R571",
+      "category": "Bike Racks"
+    },
+    {
+      "public_model": "URB-BR-003",
+      "supplier": "Chongqing Arlau Civic Equipment Manufacturing Co., Ltd",
+      "supplier_model": "BR14",
+      "catalog_page": 28,
+      "source_pdf": "/Users/gautamp/Downloads/Arlau New catalog 2022. 7 (1).pdf",
+      "dimensions": "650* \u03a642*800mm",
+      "image_ref": "R572",
+      "category": "Bike Racks"
+    },
+    {
+      "public_model": "URB-BR-004",
+      "supplier": "Chongqing Arlau Civic Equipment Manufacturing Co., Ltd",
+      "supplier_model": "BR13",
+      "catalog_page": 28,
+      "source_pdf": "/Users/gautamp/Downloads/Arlau New catalog 2022. 7 (1).pdf",
+      "dimensions": "900* \u03a648*800mm",
+      "image_ref": "R573",
+      "category": "Bike Racks"
+    },
+    {
+      "public_model": "URB-BR-005",
+      "supplier": "Chongqing Arlau Civic Equipment Manufacturing Co., Ltd",
+      "supplier_model": "BR15",
+      "catalog_page": 28,
+      "source_pdf": "/Users/gautamp/Downloads/Arlau New catalog 2022. 7 (1).pdf",
+      "dimensions": "216*80*1090mm",
+      "image_ref": "R576",
+      "category": "Bike Racks"
+    },
+    {
+      "public_model": "URB-BR-006",
+      "supplier": "Chongqing Arlau Civic Equipment Manufacturing Co., Ltd",
+      "supplier_model": "BR17",
+      "catalog_page": 28,
+      "source_pdf": "/Users/gautamp/Downloads/Arlau New catalog 2022. 7 (1).pdf",
+      "dimensions": "1800* \u03a642*800mm",
+      "image_ref": "R575",
+      "category": "Bike Racks"
+    },
+    {
+      "public_model": "URB-BR-007",
+      "supplier": "Chongqing Arlau Civic Equipment Manufacturing Co., Ltd",
+      "supplier_model": "BR16",
+      "catalog_page": 28,
+      "source_pdf": "/Users/gautamp/Downloads/Arlau New catalog 2022. 7 (1).pdf",
+      "dimensions": "300* \u03a642*800mm",
+      "image_ref": "R574",
+      "category": "Bike Racks"
+    },
+    {
+      "public_model": "URB-BR-008",
+      "supplier": "Chongqing Arlau Civic Equipment Manufacturing Co., Ltd",
+      "supplier_model": "BR19",
+      "catalog_page": 28,
+      "source_pdf": "/Users/gautamp/Downloads/Arlau New catalog 2022. 7 (1).pdf",
+      "dimensions": "\u03a6460*200*940mm",
+      "image_ref": "R577",
+      "category": "Bike Racks"
+    },
+    {
+      "public_model": "URB-BR-009",
+      "supplier": "Chongqing Arlau Civic Equipment Manufacturing Co., Ltd",
+      "supplier_model": "BR18",
+      "catalog_page": 28,
+      "source_pdf": "/Users/gautamp/Downloads/Arlau New catalog 2022. 7 (1).pdf",
+      "dimensions": "510*200*830mm",
+      "image_ref": "R580",
+      "category": "Bike Racks"
+    },
+    {
+      "public_model": "URB-BR-010",
+      "supplier": "Chongqing Arlau Civic Equipment Manufacturing Co., Ltd",
+      "supplier_model": "BR20",
+      "catalog_page": 28,
+      "source_pdf": "/Users/gautamp/Downloads/Arlau New catalog 2022. 7 (1).pdf",
+      "dimensions": "\u03a6460*940mm",
+      "image_ref": "R579",
+      "category": "Bike Racks"
+    },
+    {
+      "public_model": "URB-BR-011",
+      "supplier": "Chongqing Arlau Civic Equipment Manufacturing Co., Ltd",
+      "supplier_model": "BR28",
+      "catalog_page": 29,
+      "source_pdf": "/Users/gautamp/Downloads/Arlau New catalog 2022. 7 (1).pdf",
+      "dimensions": "2800*780*800mm",
+      "image_ref": "R593",
+      "category": "Bike Racks"
+    },
+    {
+      "public_model": "URB-BR-012",
+      "supplier": "Chongqing Arlau Civic Equipment Manufacturing Co., Ltd",
+      "supplier_model": "BR29",
+      "catalog_page": 29,
+      "source_pdf": "/Users/gautamp/Downloads/Arlau New catalog 2022. 7 (1).pdf",
+      "dimensions": "1016*\u03a648*900mm",
+      "image_ref": "R596",
+      "category": "Bike Racks"
+    },
+    {
+      "public_model": "URB-BR-013",
+      "supplier": "Chongqing Arlau Civic Equipment Manufacturing Co., Ltd",
+      "supplier_model": "BR24",
+      "catalog_page": 29,
+      "source_pdf": "/Users/gautamp/Downloads/Arlau New catalog 2022. 7 (1).pdf",
+      "dimensions": "3300*650*730mm",
+      "image_ref": "R590",
+      "category": "Bike Racks"
+    },
+    {
+      "public_model": "URB-BR-014",
+      "supplier": "Chongqing Arlau Civic Equipment Manufacturing Co., Ltd",
+      "supplier_model": "BR25",
+      "catalog_page": 29,
+      "source_pdf": "/Users/gautamp/Downloads/Arlau New catalog 2022. 7 (1).pdf",
+      "dimensions": "4000*500*500mm",
+      "image_ref": "R589",
+      "category": "Bike Racks"
+    },
+    {
+      "public_model": "URB-BR-015",
+      "supplier": "Chongqing Arlau Civic Equipment Manufacturing Co., Ltd",
+      "supplier_model": "BR21",
+      "catalog_page": 29,
+      "source_pdf": "/Users/gautamp/Downloads/Arlau New catalog 2022. 7 (1).pdf",
+      "dimensions": "1930*560*540mm",
+      "image_ref": "R591",
+      "category": "Bike Racks"
+    },
+    {
+      "public_model": "URB-BR-016",
+      "supplier": "Chongqing Arlau Civic Equipment Manufacturing Co., Ltd",
+      "supplier_model": "BR23",
+      "catalog_page": 29,
+      "source_pdf": "/Users/gautamp/Downloads/Arlau New catalog 2022. 7 (1).pdf",
+      "dimensions": "2000*700*350mm",
+      "image_ref": "R595",
+      "category": "Bike Racks"
+    },
+    {
+      "public_model": "URB-BR-017",
+      "supplier": "Chongqing Arlau Civic Equipment Manufacturing Co., Ltd",
+      "supplier_model": "BR22",
+      "catalog_page": 29,
+      "source_pdf": "/Users/gautamp/Downloads/Arlau New catalog 2022. 7 (1).pdf",
+      "dimensions": "1800*540*510mm",
+      "image_ref": "R597",
+      "category": "Bike Racks"
+    },
+    {
+      "public_model": "URB-BR-018",
+      "supplier": "Chongqing Arlau Civic Equipment Manufacturing Co., Ltd",
+      "supplier_model": "BR26",
+      "catalog_page": 29,
+      "source_pdf": "/Users/gautamp/Downloads/Arlau New catalog 2022. 7 (1).pdf",
+      "dimensions": "605*135*550mm",
+      "image_ref": "R588",
+      "category": "Bike Racks"
+    },
+    {
+      "public_model": "URB-BR-019",
+      "supplier": "Chongqing Arlau Civic Equipment Manufacturing Co., Ltd",
+      "supplier_model": "BR27",
+      "catalog_page": 29,
+      "source_pdf": "/Users/gautamp/Downloads/Arlau New catalog 2022. 7 (1).pdf",
+      "dimensions": "2200*700*760mm",
+      "image_ref": "R587",
+      "category": "Bike Racks"
+    },
+    {
+      "public_model": "URB-BD-001",
+      "supplier": "Chongqing Arlau Civic Equipment Manufacturing Co., Ltd",
+      "supplier_model": "RB11",
+      "catalog_page": 30,
+      "source_pdf": "/Users/gautamp/Downloads/Arlau New catalog 2022. 7 (1).pdf",
+      "dimensions": "\u03a689~219mm*900mm",
+      "image_ref": "R607",
+      "category": "Bollards"
+    },
+    {
+      "public_model": "URB-BD-002",
+      "supplier": "Chongqing Arlau Civic Equipment Manufacturing Co., Ltd",
+      "supplier_model": "RB13",
+      "catalog_page": 30,
+      "source_pdf": "/Users/gautamp/Downloads/Arlau New catalog 2022. 7 (1).pdf",
+      "dimensions": "\u03a689~219mm*900mm",
+      "image_ref": "R605",
+      "category": "Bollards"
+    },
+    {
+      "public_model": "URB-BD-003",
+      "supplier": "Chongqing Arlau Civic Equipment Manufacturing Co., Ltd",
+      "supplier_model": "RB12",
+      "catalog_page": 30,
+      "source_pdf": "/Users/gautamp/Downloads/Arlau New catalog 2022. 7 (1).pdf",
+      "dimensions": "\u03a689~219mm*900mm",
+      "image_ref": "R606",
+      "category": "Bollards"
+    },
+    {
+      "public_model": "URB-BD-004",
+      "supplier": "Chongqing Arlau Civic Equipment Manufacturing Co., Ltd",
+      "supplier_model": "RB14",
+      "catalog_page": 30,
+      "source_pdf": "/Users/gautamp/Downloads/Arlau New catalog 2022. 7 (1).pdf",
+      "dimensions": "\u03a689~219mm*920mm",
+      "image_ref": "R608",
+      "category": "Bollards"
+    },
+    {
+      "public_model": "URB-BD-005",
+      "supplier": "Chongqing Arlau Civic Equipment Manufacturing Co., Ltd",
+      "supplier_model": "RB16",
+      "catalog_page": 30,
+      "source_pdf": "/Users/gautamp/Downloads/Arlau New catalog 2022. 7 (1).pdf",
+      "dimensions": "120*120*900mm",
+      "image_ref": "R611",
+      "category": "Bollards"
+    },
+    {
+      "public_model": "URB-BD-006",
+      "supplier": "Chongqing Arlau Civic Equipment Manufacturing Co., Ltd",
+      "supplier_model": "RB15",
+      "catalog_page": 30,
+      "source_pdf": "/Users/gautamp/Downloads/Arlau New catalog 2022. 7 (1).pdf",
+      "dimensions": "\u03a689~219mm*920mm",
+      "image_ref": "R609",
+      "category": "Bollards"
+    },
+    {
+      "public_model": "URB-BD-007",
+      "supplier": "Chongqing Arlau Civic Equipment Manufacturing Co., Ltd",
+      "supplier_model": "RB18",
+      "catalog_page": 30,
+      "source_pdf": "/Users/gautamp/Downloads/Arlau New catalog 2022. 7 (1).pdf",
+      "dimensions": "\u03a689~219mm*900mm",
+      "image_ref": "R614",
+      "category": "Bollards"
+    },
+    {
+      "public_model": "URB-BD-008",
+      "supplier": "Chongqing Arlau Civic Equipment Manufacturing Co., Ltd",
+      "supplier_model": "RB17",
+      "catalog_page": 30,
+      "source_pdf": "/Users/gautamp/Downloads/Arlau New catalog 2022. 7 (1).pdf",
+      "dimensions": "\u03a689~219mm*900mm",
+      "image_ref": "R612",
+      "category": "Bollards"
+    },
+    {
+      "public_model": "URB-BD-009",
+      "supplier": "Chongqing Arlau Civic Equipment Manufacturing Co., Ltd",
+      "supplier_model": "RB19",
+      "catalog_page": 30,
+      "source_pdf": "/Users/gautamp/Downloads/Arlau New catalog 2022. 7 (1).pdf",
+      "dimensions": "\u03a689~219mm*900mm",
+      "image_ref": "R616",
+      "category": "Bollards"
+    },
+    {
+      "public_model": "URB-BD-010",
+      "supplier": "Chongqing Arlau Civic Equipment Manufacturing Co., Ltd",
+      "supplier_model": "RB29",
+      "catalog_page": 31,
+      "source_pdf": "/Users/gautamp/Downloads/Arlau New catalog 2022. 7 (1).pdf",
+      "dimensions": "\u03a6125*750*\u03a6266mm",
+      "image_ref": "R625",
+      "category": "Bollards"
+    },
+    {
+      "public_model": "URB-BD-011",
+      "supplier": "Chongqing Arlau Civic Equipment Manufacturing Co., Ltd",
+      "supplier_model": "RB30",
+      "catalog_page": 31,
+      "source_pdf": "/Users/gautamp/Downloads/Arlau New catalog 2022. 7 (1).pdf",
+      "dimensions": "\u03a689~219mm*900mm",
+      "image_ref": "R626",
+      "category": "Bollards"
+    },
+    {
+      "public_model": "URB-BD-012",
+      "supplier": "Chongqing Arlau Civic Equipment Manufacturing Co., Ltd",
+      "supplier_model": "RB24",
+      "catalog_page": 31,
+      "source_pdf": "/Users/gautamp/Downloads/Arlau New catalog 2022. 7 (1).pdf",
+      "dimensions": "\u03a6110*1297*\u03a6231mm",
+      "image_ref": "R633",
+      "category": "Bollards"
+    },
+    {
+      "public_model": "URB-BD-013",
+      "supplier": "Chongqing Arlau Civic Equipment Manufacturing Co., Ltd",
+      "supplier_model": "RB25",
+      "catalog_page": 31,
+      "source_pdf": "/Users/gautamp/Downloads/Arlau New catalog 2022. 7 (1).pdf",
+      "dimensions": "\u03a689~219mm*900mm",
+      "image_ref": "R632",
+      "category": "Bollards"
+    },
+    {
+      "public_model": "URB-BD-014",
+      "supplier": "Chongqing Arlau Civic Equipment Manufacturing Co., Ltd",
+      "supplier_model": "RB23",
+      "catalog_page": 31,
+      "source_pdf": "/Users/gautamp/Downloads/Arlau New catalog 2022. 7 (1).pdf",
+      "dimensions": "\u03a689~219mm*900mm",
+      "image_ref": "R628",
+      "category": "Bollards"
+    },
+    {
+      "public_model": "URB-BD-015",
+      "supplier": "Chongqing Arlau Civic Equipment Manufacturing Co., Ltd",
+      "supplier_model": "RB20",
+      "catalog_page": 31,
+      "source_pdf": "/Users/gautamp/Downloads/Arlau New catalog 2022. 7 (1).pdf",
+      "dimensions": "\u03a689~219mm*900mm",
+      "image_ref": "R639",
+      "category": "Bollards"
+    },
+    {
+      "public_model": "URB-BD-016",
+      "supplier": "Chongqing Arlau Civic Equipment Manufacturing Co., Ltd",
+      "supplier_model": "RB22",
+      "catalog_page": 31,
+      "source_pdf": "/Users/gautamp/Downloads/Arlau New catalog 2022. 7 (1).pdf",
+      "dimensions": "\u03a6219mm*900mm",
+      "image_ref": "R640",
+      "category": "Bollards"
+    },
+    {
+      "public_model": "URB-BD-017",
+      "supplier": "Chongqing Arlau Civic Equipment Manufacturing Co., Ltd",
+      "supplier_model": "RB21",
+      "catalog_page": 31,
+      "source_pdf": "/Users/gautamp/Downloads/Arlau New catalog 2022. 7 (1).pdf",
+      "dimensions": "\u03a689~219mm*900mm",
+      "image_ref": "R637",
+      "category": "Bollards"
+    },
+    {
+      "public_model": "URB-BD-018",
+      "supplier": "Chongqing Arlau Civic Equipment Manufacturing Co., Ltd",
+      "supplier_model": "RB26",
+      "catalog_page": 31,
+      "source_pdf": "/Users/gautamp/Downloads/Arlau New catalog 2022. 7 (1).pdf",
+      "dimensions": "\u03a689~219mm*900mm",
+      "image_ref": "R641",
+      "category": "Bollards"
+    },
+    {
+      "public_model": "URB-BD-019",
+      "supplier": "Chongqing Arlau Civic Equipment Manufacturing Co., Ltd",
+      "supplier_model": "RB27",
+      "catalog_page": 31,
+      "source_pdf": "/Users/gautamp/Downloads/Arlau New catalog 2022. 7 (1).pdf",
+      "dimensions": "\u03a689~219mm*900mm",
+      "image_ref": "R643",
+      "category": "Bollards"
+    },
+    {
+      "public_model": "URB-BD-020",
+      "supplier": "Chongqing Arlau Civic Equipment Manufacturing Co., Ltd",
+      "supplier_model": "RB28",
+      "catalog_page": 31,
+      "source_pdf": "/Users/gautamp/Downloads/Arlau New catalog 2022. 7 (1).pdf",
+      "dimensions": "\u03a689~219mm*900mm",
+      "image_ref": "R642",
+      "category": "Bollards"
+    },
+    {
+      "public_model": "URB-TG-001",
+      "supplier": "Chongqing Arlau Civic Equipment Manufacturing Co., Ltd",
+      "supplier_model": "TG11",
+      "catalog_page": 32,
+      "source_pdf": "/Users/gautamp/Downloads/Arlau New catalog 2022. 7 (1).pdf",
+      "dimensions": "3200*1600mm",
+      "image_ref": "R650",
+      "category": "Tree Grates"
+    },
+    {
+      "public_model": "URB-TG-002",
+      "supplier": "Chongqing Arlau Civic Equipment Manufacturing Co., Ltd",
+      "supplier_model": "TG14",
+      "catalog_page": 32,
+      "source_pdf": "/Users/gautamp/Downloads/Arlau New catalog 2022. 7 (1).pdf",
+      "dimensions": "1600*1600*1500mm",
+      "image_ref": "R652",
+      "category": "Tree Grates"
+    },
+    {
+      "public_model": "URB-TG-003",
+      "supplier": "Chongqing Arlau Civic Equipment Manufacturing Co., Ltd",
+      "supplier_model": "TG12",
+      "catalog_page": 32,
+      "source_pdf": "/Users/gautamp/Downloads/Arlau New catalog 2022. 7 (1).pdf",
+      "dimensions": "\u03c61600mm",
+      "image_ref": "R656",
+      "category": "Tree Grates"
+    },
+    {
+      "public_model": "URB-TG-004",
+      "supplier": "Chongqing Arlau Civic Equipment Manufacturing Co., Ltd",
+      "supplier_model": "TG13",
+      "catalog_page": 32,
+      "source_pdf": "/Users/gautamp/Downloads/Arlau New catalog 2022. 7 (1).pdf",
+      "dimensions": "\u03c61600mm",
+      "image_ref": "R654",
+      "category": "Tree Grates"
+    },
+    {
+      "public_model": "URB-TG-005",
+      "supplier": "Chongqing Arlau Civic Equipment Manufacturing Co., Ltd",
+      "supplier_model": "TG17",
+      "catalog_page": 32,
+      "source_pdf": "/Users/gautamp/Downloads/Arlau New catalog 2022. 7 (1).pdf",
+      "dimensions": "1600*1600mm",
+      "image_ref": "R661",
+      "category": "Tree Grates"
+    },
+    {
+      "public_model": "URB-TG-006",
+      "supplier": "Chongqing Arlau Civic Equipment Manufacturing Co., Ltd",
+      "supplier_model": "TG15",
+      "catalog_page": 32,
+      "source_pdf": "/Users/gautamp/Downloads/Arlau New catalog 2022. 7 (1).pdf",
+      "dimensions": "1600*1600mm",
+      "image_ref": "R657",
+      "category": "Tree Grates"
+    },
+    {
+      "public_model": "URB-TG-007",
+      "supplier": "Chongqing Arlau Civic Equipment Manufacturing Co., Ltd",
+      "supplier_model": "TG16",
+      "catalog_page": 32,
+      "source_pdf": "/Users/gautamp/Downloads/Arlau New catalog 2022. 7 (1).pdf",
+      "dimensions": "1600*1600mm",
+      "image_ref": "R659",
+      "category": "Tree Grates"
+    },
+    {
+      "public_model": "URB-TG-008",
+      "supplier": "Chongqing Arlau Civic Equipment Manufacturing Co., Ltd",
+      "supplier_model": "TG18",
+      "catalog_page": 32,
+      "source_pdf": "/Users/gautamp/Downloads/Arlau New catalog 2022. 7 (1).pdf",
+      "dimensions": "1600*1600mm",
+      "image_ref": "R665",
+      "category": "Tree Grates"
+    },
+    {
+      "public_model": "URB-TG-009",
+      "supplier": "Chongqing Arlau Civic Equipment Manufacturing Co., Ltd",
+      "supplier_model": "TG19",
+      "catalog_page": 32,
+      "source_pdf": "/Users/gautamp/Downloads/Arlau New catalog 2022. 7 (1).pdf",
+      "dimensions": "3200*1600mm",
+      "image_ref": "R663",
+      "category": "Tree Grates"
+    },
+    {
+      "public_model": "URB-TG-010",
+      "supplier": "Chongqing Arlau Civic Equipment Manufacturing Co., Ltd",
+      "supplier_model": "TG20",
+      "catalog_page": 33,
+      "source_pdf": "/Users/gautamp/Downloads/Arlau New catalog 2022. 7 (1).pdf",
+      "dimensions": "1600*1600mm",
+      "image_ref": "R673",
+      "category": "Tree Grates"
+    },
+    {
+      "public_model": "URB-TG-011",
+      "supplier": "Chongqing Arlau Civic Equipment Manufacturing Co., Ltd",
+      "supplier_model": "TG21",
+      "catalog_page": 33,
+      "source_pdf": "/Users/gautamp/Downloads/Arlau New catalog 2022. 7 (1).pdf",
+      "dimensions": "1600*1600mm",
+      "image_ref": "R675",
+      "category": "Tree Grates"
+    },
+    {
+      "public_model": "URB-TG-012",
+      "supplier": "Chongqing Arlau Civic Equipment Manufacturing Co., Ltd",
+      "supplier_model": "TG22",
+      "catalog_page": 33,
+      "source_pdf": "/Users/gautamp/Downloads/Arlau New catalog 2022. 7 (1).pdf",
+      "dimensions": "3200*1600mm",
+      "image_ref": "R679",
+      "category": "Tree Grates"
+    },
+    {
+      "public_model": "URB-TG-013",
+      "supplier": "Chongqing Arlau Civic Equipment Manufacturing Co., Ltd",
+      "supplier_model": "TG23",
+      "catalog_page": 33,
+      "source_pdf": "/Users/gautamp/Downloads/Arlau New catalog 2022. 7 (1).pdf",
+      "dimensions": "3200*1600mm",
+      "image_ref": "R677",
+      "category": "Tree Grates"
+    },
+    {
+      "public_model": "URB-TG-014",
+      "supplier": "Chongqing Arlau Civic Equipment Manufacturing Co., Ltd",
+      "supplier_model": "TG24",
+      "catalog_page": 33,
+      "source_pdf": "/Users/gautamp/Downloads/Arlau New catalog 2022. 7 (1).pdf",
+      "dimensions": "\u03c61600mm",
+      "image_ref": "R681",
+      "category": "Tree Grates"
+    },
+    {
+      "public_model": "URB-TG-015",
+      "supplier": "Chongqing Arlau Civic Equipment Manufacturing Co., Ltd",
+      "supplier_model": "TG25",
+      "catalog_page": 33,
+      "source_pdf": "/Users/gautamp/Downloads/Arlau New catalog 2022. 7 (1).pdf",
+      "dimensions": "\u03c61600mm",
+      "image_ref": "R683",
+      "category": "Tree Grates"
+    }
+  ]
+}
